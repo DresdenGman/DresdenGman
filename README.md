@@ -42,11 +42,22 @@ It builds on an open-source codebase that the repository credits ([AI-FanGe/Open
 
 - **20** units donated, with accessory kits · **64** people tried them · **85** survey responses (raw data published) · **3** communities taught to assemble their own.
 - **The survey also told me what's wrong.** Only 9 of the 64 were still using the glasses, and 48% said prompts were inaccurate or missed something important. Prompt accuracy is now the first thing to fix.
-- **550+ stars.** An honest status table separates what is real, what is a demo and what is only planned.
+- **630+ stars.** An honest status table separates what is real, what is a demo and what is only planned.
 
 *A research prototype — not a medical device, and not a replacement for a cane, a guide dog or mobility training.*
 
 [→ Repository & build guide](https://github.com/DresdenGman/QuietFrame) · [→ Live Lifelog demo](https://dresdengman.github.io/QuietFrame/)
+
+### Same rule, new problem: QuietForecast
+
+People who cannot easily read a screen, or who depend on powered medical devices, often hear about outage risk last. **QuietForecast** reads the National Weather Service forecast aloud in English, Spanish and Chinese, uses four marimba sounds for calm, watch, act now and not sure, and **says "not sure" below 0.70 confidence** instead of guessing.
+
+<img src="assets/quietforecast-states.jpg" width="100%" alt="QuietForecast's four states: Calm on blue, Watch on yellow, Act now on red, Not sure on grey"/>
+
+- Its outage levels are being checked against a **pre-registered rule**, recorded every morning before outcomes are known. No verdict before ten outage-days.
+- **Not yet tested with users.** A pilot with low-vision adults in Los Angeles is planned; the protocol is public.
+
+[→ Try it](https://dresdengman.github.io/QuietForecast/) · [→ Repository](https://github.com/DresdenGman/QuietForecast)
 
 <br>
 

@@ -311,7 +311,7 @@ Three early answers were deleted on 2026-11-16 after a self-audit of how they ha
 ## Community
 
 <table><tr>
-<td width="58%" valign="top"><img src="assets/site/club-brochure.jpg" width="100%" alt="The club's brochure: mathematical modeling, data visualization projects and club activities"/><br><sub>The club's own brochure</sub></td>
+<td width="58%" valign="top"><img src="assets/site/club-brochure-en.jpg" width="100%" alt="The club's brochure: mathematical modeling, data visualization projects and club activities"/><br><sub>The club's own brochure</sub></td>
 <td width="42%" valign="top">
 
 **AA Club — Applied Mathematics and AI** · *founded and led*

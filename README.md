@@ -21,9 +21,9 @@ A confident wrong answer is the most dangerous output a system can give, especia
 
 <div align="center">
 
-| **64 people** | **86.8% → 66.7%** | **0.94 → 0.10** |
+| **64 people** | **0.84 → 0.64** | **0.94 → 0.10** |
 |:---:|:---:|:---:|
-| use the AI glasses I built, across 3 communities | coverage of my "90%" forecast intervals — an ordinary winter, then a cold snap (paper under review) | information coefficient of my best trading model, after I found the leak and rejected it |
+| have tried the AI glasses I built, across 3 communities; 9 still use them | coverage of my "90%" forecast intervals — winter hours, then the hours of 38 extreme-cold events (pooled; paper under review) | information coefficient of my best trading model, after I found the leak and rejected it |
 
 **[Projects](#projects)** · **[Research](#research)** · **[Open source](#open-source)** · **[Mathematics](#mathematics)** · **[Community](#community)** · **[Competitions](#competitions)** · **[When I was wrong](#when-i-was-wrong)** · **[Writing and music](#writing-and-music)**
 
@@ -46,9 +46,9 @@ I started this because my grandmother lost most of her sight to glaucoma. When I
 
 It builds on an open-source codebase that the repository credits ([AI-FanGe/OpenAIglasses_for_Navigation](https://github.com/AI-FanGe/OpenAIglasses_for_Navigation)). What I developed: the itemized low-cost build, the confidence-gated guidance, the Lifelog app and the community program described below.
 
-- **27 units built; 20 given away** across 3 communities, with accessory kits · **64** people use them · **85** survey responses (raw data published).
+- **27 units built; 20 given away** across 3 communities, with accessory kits · **64** people have tried them · **85** survey responses (raw data published).
 - **The survey also told me what's wrong.** Only 9 of the 64 were still using the glasses, and 48% said prompts were inaccurate or missed something important. Prompt accuracy is now the first thing to fix.
-- **600+ stars.** An honest status table in the repository separates what is real, what is a demo and what is only planned.
+- An honest status table in the repository separates what is real, what is a demo and what is only planned.
 
 *A research prototype — not a medical device, and not a replacement for a cane, a guide dog or mobility training.*
 
@@ -65,7 +65,7 @@ It builds on an open-source codebase that the repository credits ([AI-FanGe/Open
 - **Survey:** 85 responses from a self-selected, non-random sample. Mean helpfulness 3.47 / 5 among the 64 who had used the glasses. 51 of the 85 were not filled in by the respondent directly (34 by a family member or volunteer, 14 by an organiser, 3 another way). Raw CSV: [docs/FEEDBACK.md](https://github.com/DresdenGman/QuietFrame/blob/main/docs/FEEDBACK.md).
 - **Real traffic-light frames (Bosch dataset):** on 61 single-state red/green frames the laptop-camera path committed to a state on only 4 (coverage 6.6%); one red frame was read as green; on 104 frames with no light it said "green" twice. A distant vehicle-camera benchmark, not head-worn performance. [docs/EVALUATION.md](https://github.com/DresdenGman/QuietFrame/blob/main/docs/EVALUATION.md)
 - **Synthetic calibration:** 0 false prompts and 0 misses on 14 drawn frames in 11 clips — drawn lamp discs, not street validation.
-- **124 automated tests** (tree at 2026-11-05; [public run](https://github.com/DresdenGman/QuietFrame/actions/runs/42235271943)) · **Privacy:** event history keeps 0 raw video, audio or location fields · **Archive:** [DOI 10.5281/zenodo.23977544](https://doi.org/10.5281/zenodo.23977544)
+- **180 automated tests** (tree at 2026-12-05) · **Privacy:** event history keeps 0 raw video, audio or location fields · **Archive:** [DOI 10.5281/zenodo.23977544](https://doi.org/10.5281/zenodo.23977544)
 - **Limits:** default perception is a colour heuristic; near-field performance has not been measured under the same protocol; the v0.4 enclosure has no published photograph of a built unit yet.
 
 </details>
@@ -78,7 +78,7 @@ People who cannot easily read a screen, or who depend on powered medical devices
 
 <img src="assets/quietforecast-states.jpg" width="100%" alt="QuietForecast's four states: Calm on blue, Watch on yellow, Act now on red, Not sure on grey"/>
 
-- Its outage levels are being checked against a **pre-registered rule**, recorded every morning before outcomes are known. No verdict before ten outage-days.
+- Its outage levels are being checked against a **pre-registered rule**, recorded automatically each day. No verdict before ten outage-days.
 - **Not yet tested with users.** A pilot with low-vision adults in Los Angeles is planned; the protocol is public.
 
 [→ Try it](https://dresdengman.github.io/QuietForecast/) · [→ Repository](https://github.com/DresdenGman/QuietForecast)
@@ -91,23 +91,23 @@ People who cannot easily read a screen, or who depend on powered medical devices
 
 Two solo-author papers, both under review. *Under review means exactly that — neither has been accepted.*
 
-- **"Calibrated for the Winter, Not for the Cold Snap"** — under review at the *International Journal of Forecasting*. A day-ahead probabilistic load forecast that looks calibrated on an ordinary winter (90% intervals covering 86.8%) covers only 66.7% in a cold snap. The protocol was written down before any results were computed. Preprints: [Zenodo](https://doi.org/10.5281/zenodo.24490221) · [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7770198) · [Research Square](https://doi.org/10.21203/rs.3.rs-11870999/v1).
+- **"Calibrated for the Winter, Not for the Cold Snap"** — under review at the *International Journal of Forecasting*. Across 38 extreme-cold events in six U.S. power systems, conformal 90% day-ahead load intervals calibrated on earlier winters cover 0.64 of event hours against 0.84 of winter hours, a gap of 20.3 percentage points (95% interval 10.0–30.5). That pooled analysis was not pre-specified; the 13 events of the pre-specified primary design alone are inconclusive (12.9 points, −5.0 to 30.8). These are the results of version 2.0.0 of the code and data repository, which supersedes an earlier version (see [When I was wrong](#when-i-was-wrong)). Preprints: [Zenodo](https://doi.org/10.5281/zenodo.24490221) · [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7770198) · [Research Square](https://doi.org/10.21203/rs.3.rs-11870999/v1).
 - **"Evaluation design and the skill of day-ahead probabilistic load forecasts during heat and cold spells"** — under review at *Applied Energy*. A pre-registered factorial study across 40 U.S. balancing authorities and 1,029 temperature-percentile events: the choice of evaluation design changes which calibration method looks best in 81% of events.
 
 <br>
 
-### 2 · Cold-spell forecasting and GERT — when "90% confident" means 12.5%
+### 2 · Cold-spell forecasting and GERT — when "90% confident" means 64%
 
-Standard annual validation says a probabilistic load forecast is well calibrated. Then an extreme cold event arrives, and it isn't. I wrote the protocol down **before** computing any results, then tested four PJM extreme-cold events (the 2014 polar vortex, 2017–18 and Winter Storm Elliott, with February 2015 as an official-forecast error anchor) using three forecasters and several conformal-style calibrators.
+Over a whole winter, a 90% load-forecast interval comes close to its promise. Then an extreme cold event arrives, and it falls well short. The current version (2.0.0) tests 38 weather-defined cold events in PJM, MISO, ERCOT, SPP, NYISO and ISO-NE (2014–2026), using only information available when the forecast was issued, with two base forecasts: my gradient-boosting quantile forecaster and the operators' own day-ahead forecasts. The first version's protocol was published in the same commit as its results, with no earlier timestamp; for the redesign behind version 2.0.0, the plan was merged as a public pull request before the pull requests that contain its results.
 
-- **The collapse is real.** A day-ahead 90% interval covered **12.5%** of polar-vortex hours, against 65.7% over the full 2014 evaluation. It replicates in a second, structurally different learner.
-- **The obvious repair fails.** Not one of 18 horizon × learner cells restored event coverage to within ±5 points of nominal in at least two of the three events while also meeting the pre-registered width and placebo conditions.
-- **Evaluation can flatter the repair.** Leave-one-event-out testing overstated some calibrators' coverage by +11.6 and +21.2 points compared with strict chronological testing.
-- PJM's own day-ahead forecasts underestimated the peak of all four events (by 1.3% to 6.6%).
+- **The gap is real, but its size is uncertain.** Conformal 90% intervals cover **0.64** of event hours against 0.84 of winter hours (20.3 points; 95% interval 10.0–30.5). This pooled 38-event analysis was not pre-specified; the 13 pre-specified primary events alone are inconclusive (12.9 points, −5.0 to 30.8).
+- **It is not just a weak forecaster.** Intervals around the operators' day-ahead forecasts (36 events) show a gap of 18.2 points (12.8–23.6), although those forecasts are more accurate than mine.
+- **The obvious repairs mostly fail.** About 92% of event misses lie above the interval. Recalibration selected without the target event repairs 3 of 23 large-gap events; calibrating on earlier cold events restores coverage only by widening intervals about 1.9-fold.
+- In the first version's four PJM events, PJM's own day-ahead forecasts underestimated every peak (by 1.3% to 6.6%).
 
-[→ PJM Cold-Spell Calibration Benchmark](https://github.com/DresdenGman/PJM-Cold-Calibration-Benchmark) · [DOI 10.5281/zenodo.24010850](https://doi.org/10.5281/zenodo.24010850)
+[→ PJM Cold-Spell Calibration Benchmark](https://github.com/DresdenGman/PJM-Cold-Calibration-Benchmark) · [DOI 10.5281/zenodo.24010849](https://doi.org/10.5281/zenodo.24010849)
 
-**GERT (Grid Extreme Risk Toolkit)** puts that lesson into a tool: a forecast may be served only after it clears a calibration gate written before the evaluation window was opened. Version 1.4 missed the gate, so the forecast endpoint refuses to serve it, and the decision is published. The Historical Lab has been piloted with **115+ users** (organizer-reported) and **57 feedback surveys averaging 4.33 / 5**; GERT is listed on [MERLOT](https://www.merlot.org) and OER Commons, and was mentored and tested by Energy Innovation.
+**GERT (Grid Extreme Risk Toolkit)** puts that lesson into a tool: a forecast may be served only after it clears a calibration gate written before the evaluation window was opened. Version 1.4 missed the gate, so the forecast endpoint refuses to serve it, and the decision is published. I ran two pilot sessions of the Historical Lab myself: **115+ participants** by my own attendance count (not published sign-ins), and **57 feedback surveys averaging 4.33 / 5**; GERT is listed on [MERLOT](https://www.merlot.org) and OER Commons (self-submitted listings), and was mentored and tested by Energy Innovation.
 
 <table><tr>
 <td width="50%"><img src="assets/site/gert-gate.jpg" width="100%" alt="Gate chart: pre-registered gate 0.030; Q50 passes, Q90, Q95 and Q99 fail"/><br><sub>The gate: Q50 passed; Q90, Q95 and Q99 failed — 1 of 4, rejected</sub></td>
@@ -125,8 +125,8 @@ Standard annual validation says a probabilistic load forecast is well calibrated
 </tr></table>
 
 - **v1.4 was not promoted.** Absolute coverage errors Q90 0.035, Q95 0.044, Q99 0.032 against a gate of ≤ 0.03. Pinball skill against the seasonal baseline was +0.76 to +0.84 — skilled, and still rejected: the gate is the decision, not the skill score. [Decision record](https://github.com/DresdenGman/Grid-Extreme-Risk-Toolkit-GERT-/blob/main/docs/DECISION_RECORD_ERCOT_v1_4.md)
-- **Historical Lab:** 216 hours of measured ERCOT load. At an assumed 80,000 MW, observed load exceeds capacity for 21 hours (66,683 MWh unserved-energy proxy); with a 5% load reduction, 7 hours. The capacity is an assumption, not a measurement.
-- **Tests:** 142 backend and 51 frontend, passing on 2026-11-17. **Archives:** software [DOI 10.5281/zenodo.23982226](https://doi.org/10.5281/zenodo.23982226) · dataset [DOI 10.5281/zenodo.22975251](https://doi.org/10.5281/zenodo.22975251)
+- **Historical Lab:** 216 hours of measured ERCOT load in three 72-hour cases. In the summer-2023 case (72 hours), at an assumed 80,000 MW, observed load exceeds capacity for 21 hours (66,683 MWh unserved-energy proxy); with a 5% load reduction, 7 hours. The capacity is an assumption, not a measurement.
+- **Tests:** 147 backend and 83 frontend, passing on 2026-12-05. **Archives:** software [DOI 10.5281/zenodo.23982226](https://doi.org/10.5281/zenodo.23982226) · dataset [DOI 10.5281/zenodo.22975251](https://doi.org/10.5281/zenodo.22975251)
 - **Limits:** the v1.4 window is 96 hours, small for tail quantiles; GERT is decision-support research, not a grid controller; v1.5 is pre-registered as a plan, with no result claimed.
 
 </details>
@@ -144,7 +144,7 @@ I built an A-share machine-learning strategy and ran **200+ LightGBM fits** acro
 A clean negative result is worth more to me than a profitable-looking lie, and I wrote the project up that way. *Stated plainly: the original training and the RQAlpha data are not in the repository, so the 200+ fits cannot be reproduced from it.*
 [→ Interactive write-up](https://dresdengman.github.io/the-backtest-that-lied) · [→ Repository](https://github.com/DresdenGman/the-backtest-that-lied)
 
-**EPSILON** turns that habit into a system other people run. I built its core backtesting and assumption-audit engine; after I founded the AA Club (below), its members took over the review worksheet (now v2), the front end, data-preprocessing scripts and the beginner docs, while I keep core computation, the perturbation engine and release review. Its fixed reference case is a recorded **rejection**: baseline −7.75%, 0 of 5 stress tests passed. **300+ stars.**
+**EPSILON** turns that habit into a system other people run. I built its core backtesting and assumption-audit engine; after I founded the AA Club (below), its members took over the review worksheet (now v2), the front end, data-preprocessing scripts and the beginner docs, while I keep core computation, the perturbation engine and release review. Its fixed reference case is a recorded **rejection**: baseline −7.75%, 0 of 5 stress tests passed.
 
 <table><tr>
 <td width="62%"><img src="assets/site/epsilon-evidence.jpg" width="100%" alt="EPSILON lab, evidence view, demo mode"/><br><sub>Lab · evidence view · demo-mode screenshot, not historical performance</sub></td>
@@ -190,7 +190,7 @@ A decision operating system that keeps the contract made before anyone knew the 
 
 ## Open source
 
-**31 merged pull requests across 20 third-party repositories** (GitHub API audit, November 25, 2026; my own projects are excluded), plus one curated-list entry. Every pull request, with its file and line counts and the maintainer exchange behind it, is on [my open-source page](https://dresdengoehner.com/contributions).
+**31 merged pull requests across 20 third-party repositories** (GitHub search, December 5, 2026; my own projects are excluded), plus one curated-list entry. Every pull request, with its file and line counts and the maintainer exchange behind it, is on [my open-source page](https://dresdengoehner.com/contributions).
 
 **The repositories I have contributed to have 300,000+ combined GitHub stars** (Dify, Argo CD, PEFT, NetworkX, Tornado and others). That is the reach of the projects I worked in, not stars earned by my patches.
 
@@ -246,6 +246,8 @@ What I want you to see is how the work changes in review:
 | ag2ai/faststream | [#3015](https://github.com/ag2ai/faststream/pull/3015) | Redis `StreamSub` declare option | +55 −1 |
 | argoproj/argo-cd | [#29173](https://github.com/argoproj/argo-cd/pull/29173) | Fix config-management-plugin docs link | +1 −1 |
 | langgenius/dify | [#38626](https://github.com/langgenius/dify/pull/38626) | `caplog` instead of patching `logger.warning` in a test | +6 −5 |
+| SALib/SALib | [#719](https://github.com/SALib/SALib/pull/719) | Warn when second-order Sobol indices are requested with fewer than 3 parameters or groups | — |
+| scikit-rf/scikit-rf | [#1466](https://github.com/scikit-rf/scikit-rf/pull/1466) | Fix `interpolate_from_params` for duplicated and unordered parameter values | — |
 | wilsonfreitas/awesome-quant | [#735](https://github.com/wilsonfreitas/awesome-quant/pull/735) | List entry for EPSILON (disclosed as the author's own) | +1 −0 |
 
 </details>
@@ -385,7 +387,8 @@ Most portfolios list wins. These are mine in the other direction, and each is do
 
 - **A 0.94 information coefficient** that was target leakage. Fixing it and rejecting the strategy is [Project 3](https://github.com/DresdenGman/the-backtest-that-lied).
 - **A release I did not promote.** My grid-risk toolkit's v1.4 missed its own predeclared coverage gate (absolute error ≤ 0.03; the Q90 error was 0.035), so I did not ship it as an improvement. [GERT](https://github.com/DresdenGman/Grid-Extreme-Risk-Toolkit-GERT-)
-- **A pre-registered criterion I narrowly missed.** The strictest form of my cold-spell collapse hypothesis failed on Winter Storm Elliott, and I report it that way.
+- **A pre-specified criterion I narrowly missed.** In the first version of my cold-spell study, the strictest form of the collapse hypothesis failed on Winter Storm Elliott, and I report it that way.
+- **Cold-spell results I withdrew.** The score normaliser in my own leave-one-event-out calibration was wrong, so I corrected it and withdrew the first version's leave-one-event-out numbers; the original frontier condition in the repair test was also mis-coded. The first version's headline claims are marked superseded, and a "replication" by my second learner does not count, because that learner turned out to predict almost the same value for every hour. [PJM benchmark](https://github.com/DresdenGman/PJM-Cold-Calibration-Benchmark)
 - **A PR I shrank.** My NetworkX warning was reduced to documentation after review.
 - **Glasses that don't yet work well enough.** Nearly half of surveyed users found the prompts inaccurate, and only 9 of 64 were still using them.
 - **Answers I took down.** I deleted three early Math Stack Exchange answers after auditing how they had been received.

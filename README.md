@@ -23,7 +23,7 @@ A confident wrong answer is the most dangerous output a system can give, especia
 
 | **64 people** | **0.84 → 0.64** | **0.94 → 0.10** |
 |:---:|:---:|:---:|
-| have tried the AI glasses I built, across 3 communities; 9 still use them | coverage of my "90%" forecast intervals — winter hours, then the hours of 38 extreme-cold events (pooled; paper under review) | information coefficient of my best trading model, after I found the leak and rejected it |
+| have tried the AI glasses I built (survey count); 9 still use them | coverage of my "90%" forecast intervals — winter hours, then the hours of 38 extreme-cold events (pooled; paper under review) | information coefficient of my best trading model, after I found the leak and rejected it |
 
 **[Projects](#projects)** · **[Research](#research)** · **[Open source](#open-source)** · **[Mathematics](#mathematics)** · **[Community](#community)** · **[Competitions](#competitions)** · **[When I was wrong](#when-i-was-wrong)** · **[Writing and music](#writing-and-music)**
 
@@ -46,7 +46,7 @@ I started this because my grandmother lost most of her sight to glaucoma. When I
 
 It builds on an open-source codebase that the repository credits ([AI-FanGe/OpenAIglasses_for_Navigation](https://github.com/AI-FanGe/OpenAIglasses_for_Navigation)). What I developed: the itemized low-cost build, the confidence-gated guidance, the Lifelog app and the community program described below.
 
-- **27 units built; 20 given away** across 3 communities, with accessory kits · **64** people have tried them · **85** survey responses (raw data published).
+- **20 units given away** with accessory kits; making instruction in 3 communities (my own count) · **64** survey respondents have used them · **85** survey responses (raw data published).
 - **The survey also told me what's wrong.** Only 9 of the 64 were still using the glasses, and 48% said prompts were inaccurate or missed something important. Prompt accuracy is now the first thing to fix.
 - An honest status table in the repository separates what is real, what is a demo and what is only planned.
 
@@ -107,7 +107,7 @@ Over a whole winter, a 90% load-forecast interval covers about 84% of hours, alr
 
 [→ PJM Cold-Spell Calibration Benchmark](https://github.com/DresdenGman/PJM-Cold-Calibration-Benchmark) · [DOI 10.5281/zenodo.24010849](https://doi.org/10.5281/zenodo.24010849)
 
-**GERT (Grid Extreme Risk Toolkit)** puts that lesson into a tool: a forecast may be served only after it clears a calibration gate written before the evaluation window was opened. Version 1.4 missed the gate, so the forecast endpoint refuses to serve it, and the decision is published. I ran two pilot sessions of the Historical Lab myself: **115+ participants** by my own attendance count (not published sign-ins), and **57 feedback surveys averaging 4.33 / 5**; GERT is listed on [MERLOT](https://www.merlot.org) and OER Commons (self-submitted listings), and was mentored and tested by Energy Innovation.
+**GERT (Grid Extreme Risk Toolkit)** puts that lesson into a tool: a forecast may be served only after it clears a calibration gate written before the evaluation window was opened. Version 1.4 missed the gate, so the forecast endpoint refuses to serve it, and the decision is published. I ran two pilot sessions of the Historical Lab myself: **115+ participants** by my own attendance count (not published sign-ins), and **57 follow-up survey responses** (53 from the two sessions, 4 from people who ran the lab on their own) **averaging 4.33 / 5** (raw responses not published); GERT is listed on [MERLOT](https://www.merlot.org) and OER Commons (self-submitted listings), and was mentored and tested by Energy Innovation.
 
 <table><tr>
 <td width="50%"><img src="assets/site/gert-gate.jpg" width="100%" alt="Gate chart: pre-registered gate 0.030; Q50 passes, Q90, Q95 and Q99 fail"/><br><sub>The gate: Q50 passed; Q90, Q95 and Q99 failed — 1 of 4, rejected</sub></td>
@@ -176,7 +176,7 @@ A clean negative result is worth more to me than a profitable-looking lie, and I
 
 <img align="right" src="assets/site/futureos.jpg" width="42%" alt="FutureOS guided walkthrough, interface capture"/>
 
-A decision operating system that keeps the contract made before anyone knew the answer — the question, a probability, a success rule, a deadline — then tracks how the belief updates until it resolves, so the quality of the process is scored separately from the luck of the outcome (Brier scoring, Bayesian revision).
+A decision operating system that keeps the contract made before anyone knew the answer — the question, a probability, a success rule, a deadline — then keeps each update you record, with the evidence you cite, until it resolves. The original forecast is scored with the Brier rule, so later updates cannot improve the score; separating process from luck is a written reflection, not a computed score.
 
 **The thinnest evidence of anything here:** the public impact ledger records 2 instrument starts and 2 completions. It makes no claim yet that using it improves judgment.
 
@@ -246,9 +246,11 @@ What I want you to see is how the work changes in review:
 | ag2ai/faststream | [#3015](https://github.com/ag2ai/faststream/pull/3015) | Redis `StreamSub` declare option | +55 −1 |
 | argoproj/argo-cd | [#29173](https://github.com/argoproj/argo-cd/pull/29173) | Fix config-management-plugin docs link | +1 −1 |
 | langgenius/dify | [#38626](https://github.com/langgenius/dify/pull/38626) | `caplog` instead of patching `logger.warning` in a test | +6 −5 |
-| SALib/SALib | [#719](https://github.com/SALib/SALib/pull/719) | Warn when second-order Sobol indices are requested with fewer than 3 parameters or groups | — |
-| scikit-rf/scikit-rf | [#1466](https://github.com/scikit-rf/scikit-rf/pull/1466) | Fix `interpolate_from_params` for duplicated and unordered parameter values | — |
+| SALib/SALib | [#719](https://github.com/SALib/SALib/pull/719) | Warn when second-order Sobol indices are requested with fewer than 3 parameters or groups | +174 −1 |
+| scikit-rf/scikit-rf | [#1466](https://github.com/scikit-rf/scikit-rf/pull/1466) | `interpolate_from_params`: interpolate on each network's own parameter value, and raise a clear error on duplicated or ambiguous values | +154 −9 |
 | wilsonfreitas/awesome-quant | [#735](https://github.com/wilsonfreitas/awesome-quant/pull/735) | List entry for EPSILON (disclosed as the author's own) | +1 −0 |
+
+Size is the whole merged diff, including commits maintainers pushed to my branch. For example, in SALib #693 my commit is +42 lines; the maintainer added the extra tests and a refactor.
 
 </details>
 

@@ -190,7 +190,7 @@ A decision operating system that keeps the contract made before anyone knew the 
 
 ## Open source
 
-**31 merged pull requests across 20 third-party repositories** (GitHub search, December 5, 2026; my own projects are excluded), plus one curated-list entry. Every pull request, with its file and line counts and the maintainer exchange behind it, is on [my open-source page](https://dresdengoehner.com/contributions).
+**32 merged pull requests across 21 third-party repositories** (GitHub search, December 10, 2026; my own projects are excluded), plus one curated-list entry. Every pull request, with its file and line counts and the maintainer exchange behind it, is on [my open-source page](https://dresdengoehner.com/contributions).
 
 **The repositories I have contributed to have 300,000+ combined GitHub stars** (Dify, Argo CD, PEFT, NetworkX, Tornado and others). That is the reach of the projects I worked in, not stars earned by my patches.
 
@@ -248,6 +248,7 @@ What I want you to see is how the work changes in review:
 | langgenius/dify | [#38626](https://github.com/langgenius/dify/pull/38626) | `caplog` instead of patching `logger.warning` in a test | +6 −5 |
 | SALib/SALib | [#719](https://github.com/SALib/SALib/pull/719) | Warn when second-order Sobol indices are requested with fewer than 3 parameters or groups | +174 −1 |
 | scikit-rf/scikit-rf | [#1466](https://github.com/scikit-rf/scikit-rf/pull/1466) | `interpolate_from_params`: interpolate on each network's own parameter value, and raise a clear error on duplicated or ambiguous values | +154 −9 |
+| perrygeo/python-rasterstats | [#334](https://github.com/perrygeo/python-rasterstats/pull/334) | `zonal_stats` masked-array and nodata handling | +80 −4 |
 | wilsonfreitas/awesome-quant | [#735](https://github.com/wilsonfreitas/awesome-quant/pull/735) | List entry for EPSILON (disclosed as the author's own) | +1 −0 |
 
 Size is the whole merged diff, including commits maintainers pushed to my branch. For example, in SALib #693 my commit is +42 lines; the maintainer added the extra tests and a refactor.

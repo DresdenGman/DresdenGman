@@ -80,10 +80,11 @@ It builds on an open-source codebase that the repository credits ([AI-FanGe/Open
 
 People who cannot easily read a screen, or who depend on powered medical devices, often hear about outage risk last. **QuietForecast** reads the National Weather Service forecast aloud in English, Spanish and Chinese, uses four marimba sounds for calm, watch, act now and not sure, and **says "not sure" below 0.70 confidence** instead of guessing.
 
-<img src="assets/quietforecast-states.jpg" width="100%" alt="QuietForecast's four states: Calm on blue, Watch on yellow, Act now on red, Not sure on grey"/>
+<div align="center">
+<img src="assets/quietforecast-states.jpg" width="62%" alt="QuietForecast's four states: Calm on blue, Watch on yellow, Act now on red, Not sure on grey"/>
+</div>
 
-- Its outage levels are being checked against a **pre-registered rule**, recorded automatically each day. No verdict before ten outage-days.
-- **Not yet tested with users.** A pilot with low-vision adults in Los Angeles is planned; the protocol is public.
+<sub>Outage levels are being checked against a pre-registered rule, recorded daily; no verdict before ten outage-days. Not yet tested with users — a pilot with low-vision adults in Los Angeles is planned, and the protocol is public.</sub>
 
 [→ Try it](https://dresdengman.github.io/QuietForecast/) · [→ Repository](https://github.com/DresdenGman/QuietForecast)
 

@@ -53,6 +53,7 @@ It builds on an open-source codebase that the repository credits ([AI-FanGe/Open
 - **20 units given away** with accessory kits; making instruction in 3 communities (my own count) · **64** survey respondents have used them · **85** survey responses (raw data published).
 - **The survey also told me what's wrong.** Only 9 of the 64 were still using the glasses, and 48% said prompts were inaccurate or missed something important. Prompt accuracy is now the first thing to fix.
 - An honest status table in the repository separates what is real, what is a demo and what is only planned.
+- **OSHWA-certified open-source hardware** ([UID US002879](https://certification.oshwa.org/list.html)) · **Fiscally sponsored by The Hack Foundation**, a 501(c)(3) nonprofit, via [HCB](https://hcb.hackclub.com/ai-glasses-for-navigation) — donations are tax-deductible in the US · **First external contributor merged** ([PR #42](https://github.com/DresdenGman/QuietFrame/pull/42)).
 
 *A research prototype — not a medical device, and not a replacement for a cane, a guide dog or mobility training.*
 
@@ -69,7 +70,7 @@ It builds on an open-source codebase that the repository credits ([AI-FanGe/Open
 - **Survey:** 85 responses from a self-selected, non-random sample. Mean helpfulness 3.47 / 5 among the 64 who had used the glasses. 51 of the 85 were not filled in by the respondent directly (34 by a family member or volunteer, 14 by an organiser, 3 another way). Raw CSV: [docs/FEEDBACK.md](https://github.com/DresdenGman/QuietFrame/blob/main/docs/FEEDBACK.md).
 - **Real traffic-light frames (Bosch dataset):** on 61 single-state red/green frames the laptop-camera path committed to a state on only 4 (coverage 6.6%); one red frame was read as green; on 104 frames with no light it said "green" twice. A distant vehicle-camera benchmark, not head-worn performance. [docs/EVALUATION.md](https://github.com/DresdenGman/QuietFrame/blob/main/docs/EVALUATION.md)
 - **Synthetic calibration:** 0 false prompts and 0 misses on 14 drawn frames in 11 clips — drawn lamp discs, not street validation.
-- **183 automated tests** (tree at 2026-12-05) · **Privacy:** event history keeps 0 raw video, audio or location fields · **Archive:** [DOI 10.5281/zenodo.23977544](https://doi.org/10.5281/zenodo.23977544)
+- **226 automated tests** (tree at 2026-12-11) · **Privacy:** event history keeps 0 raw video, audio or location fields · **Archive:** [DOI 10.5281/zenodo.23977544](https://doi.org/10.5281/zenodo.23977544)
 - **Limits:** default perception is a colour heuristic; near-field performance has not been measured under the same protocol; the v0.4 enclosure has no published photograph of a built unit yet.
 
 </details>

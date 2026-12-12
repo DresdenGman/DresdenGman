@@ -53,7 +53,7 @@ It builds on an open-source codebase that the repository credits ([AI-FanGe/Open
 - **20 units given away** with accessory kits; making instruction in 3 communities (my own count) · **64** survey respondents have used them · **85** survey responses (raw data published).
 - **The survey also told me what's wrong.** Only 9 of the 64 were still using the glasses, and 48% said prompts were inaccurate or missed something important. Prompt accuracy is now the first thing to fix.
 - An honest status table in the repository separates what is real, what is a demo and what is only planned.
-- **OSHWA-certified open-source hardware** ([UID US002879](https://certification.oshwa.org/list.html)) · **Fiscally sponsored by The Hack Foundation**, a 501(c)(3) nonprofit — donations are tax-deductible in the US · **First external contributor merged** ([PR #42](https://github.com/DresdenGman/QuietFrame/pull/42)).
+- **OSHWA-certified open-source hardware** ([UID US002879](https://certification.oshwa.org/list.html)) · **501(c)(3) nonprofit** — donations are tax-deductible in the US · **First external contributor merged** ([PR #42](https://github.com/DresdenGman/QuietFrame/pull/42)).
 
 *A research prototype — not a medical device, and not a replacement for a cane, a guide dog or mobility training.*
 

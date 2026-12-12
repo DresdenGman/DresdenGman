@@ -76,17 +76,9 @@ It builds on an open-source codebase that the repository credits ([AI-FanGe/Open
 
 [→ Repository & build guide](https://github.com/DresdenGman/QuietFrame) · [→ Live Lifelog demo](https://dresdengman.github.io/QuietFrame/) · [→ Full record](https://dresdengoehner.com/projects/glasses.html)
 
-#### Same rule, new problem: QuietForecast
+**Same rule, smaller side project — QuietForecast.** It reads the National Weather Service outage forecast aloud (English, Spanish, Chinese; four marimba sounds) for people who cannot easily read a screen or depend on powered medical devices, and says "not sure" below 0.70 confidence. Levels are checked against a pre-registered rule; not yet tested with users. [→ Try it](https://dresdengman.github.io/QuietForecast/) · [→ Repository](https://github.com/DresdenGman/QuietForecast)
 
-People who cannot easily read a screen, or who depend on powered medical devices, often hear about outage risk last. **QuietForecast** reads the National Weather Service forecast aloud in English, Spanish and Chinese, uses four marimba sounds for calm, watch, act now and not sure, and **says "not sure" below 0.70 confidence** instead of guessing.
-
-<div align="center">
-<img src="assets/quietforecast-states.jpg" width="62%" alt="QuietForecast's four states: Calm on blue, Watch on yellow, Act now on red, Not sure on grey"/>
-</div>
-
-<sub>Outage levels are being checked against a pre-registered rule, recorded daily; no verdict before ten outage-days. Not yet tested with users — a pilot with low-vision adults in Los Angeles is planned, and the protocol is public.</sub>
-
-[→ Try it](https://dresdengman.github.io/QuietForecast/) · [→ Repository](https://github.com/DresdenGman/QuietForecast)
+<img src="assets/quietforecast-strip.jpg" width="100%" alt="QuietForecast's four states in a row: Calm on blue, Watch on yellow, Act now on red, Not sure on grey"/>
 
 <br>
 

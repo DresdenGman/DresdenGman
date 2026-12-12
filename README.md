@@ -1,5 +1,5 @@
 <div align="center">
-<img src="assets/profile-banner-v2.png" width="100%" alt="Dresden Goehner — Applied Mathematics · Trustworthy ML · Scientific Open Source"/>
+<img src="assets/profile-banner-v3.png" width="100%" alt="Dresden — Applied Mathematics · Trustworthy ML · Scientific Open Source"/>
 </div>
 
 <div align="center">

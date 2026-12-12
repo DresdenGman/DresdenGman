@@ -2,6 +2,10 @@
 <img src="assets/profile-banner.png" width="100%" alt="Dresden Goehner — Applied Mathematics · Trustworthy ML · Scientific Open Source"/>
 </div>
 
+<div align="center">
+<img src="assets/profile-header.svg" width="100%" alt="I build systems that admit when they might be wrong. Then I test them where they break. A confident wrong answer is the most dangerous output."/>
+</div>
+
 <br>
 
 <div align="center">

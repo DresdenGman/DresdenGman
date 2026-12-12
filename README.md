@@ -10,7 +10,7 @@
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/dresdengoehner.com-000000?style=flat-square&logo=safari&logoColor=white)](https://dresdengoehner.com)&nbsp;
+[![Website](https://img.shields.io/badge/Website-000000?style=flat-square&logo=safari&logoColor=white)](https://dresdengoehner.com)&nbsp;
 [![Proof & provenance](https://img.shields.io/badge/Proof_%26_Provenance-000000?style=flat-square&logo=github&logoColor=white)](https://dresdengoehner.com/proof.html)&nbsp;
 [![Math Stack Exchange](https://img.shields.io/badge/Math_Stack_Exchange-000000?style=flat-square&logo=stackexchange&logoColor=white)](https://math.stackexchange.com/users/1769665/dresdeng)&nbsp;
 [![The Backtest That Lied](https://img.shields.io/badge/The_Backtest_That_Lied-000000?style=flat-square&logo=github&logoColor=white)](https://dresdengman.github.io/the-backtest-that-lied)
@@ -413,7 +413,7 @@ I am responsible for every change I submit. I use AI tools as a secondary aid, n
 
 > *If a test cannot stop a release, it is not a gate; it is decoration.*
 
-**Marimba and orchestra.** I have played percussion since grade 3 and led my school symphony orchestra as its president since grade 7; we took a city-level first place. The music playing on [dresdengoehner.com](https://dresdengoehner.com) is me on marimba, and QuietForecast's four alert sounds are marimba figures: a held roll means "not sure".
+**Marimba and orchestra.** I have played percussion since grade 3 and led my school symphony orchestra as its president since grade 7; we took a city-level first place. The music playing on [my website](https://dresdengoehner.com) is me on marimba, and QuietForecast's four alert sounds are marimba figures: a held roll means "not sure".
 
 <br>
 
@@ -423,6 +423,6 @@ I am responsible for every change I submit. I use AI tools as a secondary aid, n
 
 **Energy Policy Modeling Intern, [Energy Innovation: Policy & Technology LLC](https://energyinnovation.org/), summers 2025 and 2026** — electricity-demand forecasting, extreme-weather calibration and tail-risk analysis.
 
-[dresdengoehner.com](https://dresdengoehner.com) · [proof & provenance](https://dresdengoehner.com/proof.html) · [Math Stack Exchange](https://math.stackexchange.com/users/1769665/dresdeng)
+[website](https://dresdengoehner.com) · [proof & provenance](https://dresdengoehner.com/proof.html) · [Math Stack Exchange](https://math.stackexchange.com/users/1769665/dresdeng)
 
 </div>

@@ -348,37 +348,7 @@ My work since August 2025: adapting the English AI-proof error bank for Chinese 
 
 ## Competitions
 
-Certificates for each result are on [my proof page](https://dresdengoehner.com/proof.html), which also says which numbers are printed on the certificate and which are my own records.
-
-| | |
-|:--|:--|
-| **USA Mathematical Olympiad 2026** | Qualifier (via AIME) |
-| **AIME 2026** | 14 / 15 · Certificate of Excellence |
-| **British Mathematical Olympiad Round 2, 2026** | 27 / 40 · Distinction · Best in School *(international, unranked)* |
-| **Stanford Math Tournament 2026** | Algebra 3rd · Discrete 7th *(online division)* |
-| **British Physics Olympiad Round 1, 2025–26** | 80 / 100 · Global Top Gold · Best in School |
-| **UK Senior Mathematical Challenge 2025** | 120 / 125 · Gold |
-| **LSE Economics Challenge 2025** | 97 / 100 · Top Gold |
-| **World Scholar's Cup 2025, Beijing Round, Senior Division** | Overall Champion Scholar · Champion Scholar's Bowl team · 3rd place team · 8 gold medals · Global Qualifier |
-| **USA Computing Olympiad (USACO)** | Gold Division |
-| **American Computer Science League, Senior Division, 2025–26** | Written 6 / 6 · Program 6 / 6 |
-| **Diamond Challenge 2026, Semifinal (Beijing)** | Third Prize |
-
-<table><tr>
-<td width="20%" align="center" valign="middle"><img src="assets/site/cert-aime.jpg" width="100%" alt="AIME 2026 Certificate of Excellence"/><br><sub>AIME 2026</sub></td>
-<td width="20%" align="center" valign="middle"><img src="assets/site/cert-bmo.jpg" width="100%" alt="BMO Round 2 2026 Certificate of Distinction"/><br><sub>BMO Round 2</sub></td>
-<td width="20%" align="center" valign="middle"><img src="assets/site/cert-smt-algebra.jpg" width="100%" alt="Stanford Math Tournament 2026 Algebra, 3rd place"/><br><sub>SMT Algebra 3rd</sub></td>
-<td width="20%" align="center" valign="middle"><img src="assets/site/cert-smt-discrete.jpg" width="100%" alt="Stanford Math Tournament 2026 Discrete, 7th place"/><br><sub>SMT Discrete 7th</sub></td>
-<td width="20%" align="center" valign="middle"><img src="assets/site/cert-bpho.jpg" width="100%" alt="BPhO Round 1 Global Top Gold"/><br><sub>BPhO Top Gold</sub></td>
-</tr><tr>
-<td width="20%" align="center" valign="middle"><img src="assets/site/cert-smc.jpg" width="100%" alt="UK Senior Mathematical Challenge 2025 Gold"/><br><sub>UKMT SMC Gold</sub></td>
-<td width="20%" align="center" valign="middle"><img src="assets/site/cert-lse.jpg" width="100%" alt="LSE Economics Challenge 2025 Top Gold"/><br><sub>LSE Top Gold</sub></td>
-<td width="20%" align="center" valign="middle"><img src="assets/site/cert-acsl.jpg" width="100%" alt="ACSL Senior Division 2025–26 certificate"/><br><sub>ACSL Senior</sub></td>
-<td width="20%" align="center" valign="middle"><img src="assets/site/cert-wsc-2025.jpg" width="100%" alt="World Scholar's Cup 2025 Beijing Round individual awards"/><br><sub>World Scholar's Cup</sub></td>
-<td width="20%" align="center" valign="middle"><img src="assets/site/usaco-gold.jpg" width="100%" alt="USACO account page showing the Gold division"/><br><sub>USACO Gold</sub></td>
-</tr></table>
-
-<br>
+USAMO 2026 Qualifier · AIME 2026 14/15 · BMO Round 2 Distinction · SMT 2026 Algebra 3rd, Discrete 7th · BPhO Round 1 Global Top Gold · USACO Gold. Certificates are on [my proof page](https://dresdengoehner.com/proof.html).
 
 ---
 

@@ -1,9 +1,9 @@
 <div align="center">
-<img src="assets/profile-banner-v3.png" width="100%" alt="Dresden — Applied Mathematics · Trustworthy ML · Scientific Open Source"/>
+<img src="assets/profile-banner.svg" width="100%" alt="Dresden — Applied Mathematics · Trustworthy ML · Scientific Open Source"/>
 </div>
 
 <div align="center">
-<img src="assets/profile-header.svg" width="100%" alt="I build systems that admit when they might be wrong. Then I test them where they break. A confident wrong answer is the most dangerous output."/>
+<img src="assets/profile-header.svg" width="100%" alt="I build systems that admit when they might be wrong. Then I test them where they break. A confident wrong answer is the most dangerous output. Figure: 38 illustrative cold-event traces; the parts above the 90% interval are red."/>
 </div>
 
 <br>

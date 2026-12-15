@@ -313,8 +313,8 @@ Three early answers were deleted on 2026-11-16 after a self-audit of how they ha
 ## Community
 
 <table><tr>
-<td width="58%" valign="top"><img src="assets/site/club-brochure-en.jpg" width="100%" alt="The club's brochure: mathematical modeling, data visualization projects and club activities"/><br><sub>The club's own brochure</sub></td>
-<td width="42%" valign="top">
+<td width="22%" valign="top"><img src="assets/site/club-brochure-en.jpg" width="100%" alt="The club's brochure: mathematical modeling, data visualization projects and club activities"/><br><sub>The club's own brochure</sub></td>
+<td width="28%" valign="top">
 
 **AA Club — Applied Mathematics and AI** · *founded and led*
 
@@ -324,9 +324,8 @@ A club built as a system, not a meeting. New members learn by doing real project
 - **Assumption Clinics:** five sessions so far, each deep-reviewing 2–3 members' models against the EPSILON worksheet. The recent ones were run entirely by members — the system now works without me in the room.
 
 </td>
-</tr><tr>
-<td width="58%" valign="top"><img src="assets/site/proof-to-ai-group.jpg" width="100%" alt="Proof to AI students and mentors, group photo"/><br><sub>Proof to AI · students and mentors</sub></td>
-<td width="42%" valign="top">
+<td width="22%" valign="top"><img src="assets/site/proof-to-ai-group.jpg" width="100%" alt="Proof to AI students and mentors, group photo"/><br><sub>Proof to AI · students and mentors</sub></td>
+<td width="28%" valign="top">
 
 **Proof to AI** · *U.S. 501(c)(3) nonprofit · First Student Ambassador, China Region*
 

@@ -209,11 +209,11 @@ Three smaller design studies. Every picture here is a render, and each caption s
 <sub>Renders of the meshes, not photographs · nothing has been printed, reviewed by a braille transcriber, or tried with a blind or low-vision student yet</sub>
 </td>
 <td width="33%" valign="top">
-<img src="assets/code-rain-ring.jpg" width="100%" alt="Code Rain Ring: a square-headed metal ring with green code rain on a small display, AI-assisted concept render based on the CAD"/>
+<img src="assets/code-rain-ring.jpg" width="100%" alt="Code Rain Ring: left, a square-headed metal ring with green code rain on a small display, AI-assisted concept render based on the CAD; right, exploded CAD render showing glass, OLED, PCB, batteries, cover strip and charging socket"/>
 
 **[Code Rain Ring](https://github.com/DresdenGman/code-rain-ring)** · A metal ring with Matrix-style code rain on a 0.66" OLED: tap to wake, magnetic charging, a head about 4.15 mm thick, in two sizes. Designed from scratch in parametric CAD (Python + CadQuery) over 10 iterations, inspired by Daniel Idle's Digital Rain Ring.
 
-<sub>AI-assisted concept render based on the CAD, not a photograph · the repo lists the open issues, including how the display goes into the shell</sub>
+<sub>Left: AI-assisted concept render based on the CAD, not a photograph · right: direct CAD render, exploded (glass, OLED, PCB, batteries, strip, socket) · the repo lists the open issues, including how the display goes into the shell</sub>
 </td>
 </tr></table>
 

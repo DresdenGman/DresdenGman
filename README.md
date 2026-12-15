@@ -112,8 +112,8 @@ Over a whole winter, a 90% load-forecast interval covers about 84% of hours, alr
 **GERT (Grid Extreme Risk Toolkit)** puts that lesson into a tool: a forecast may be served only after it clears a calibration gate written before the evaluation window was opened. Version 1.4 missed the gate, so the forecast endpoint refuses to serve it, and the decision is published.
 
 <table><tr>
-<td width="50%"><img src="assets/site/gert-gate.jpg" width="100%" alt="Gate chart: pre-registered gate 0.030; Q50 passes, Q90, Q95 and Q99 fail"/><br><sub>The gate: Q50 passed; Q90, Q95 and Q99 failed — 1 of 4, rejected</sub></td>
-<td width="50%"><img src="assets/site/gert-load-curve.jpg" width="100%" alt="ERCOT summer load curve against an assumed 80,000 MW capacity"/><br><sub>Historical Lab: ERCOT summer 2023 load against an assumed 80,000 MW</sub></td>
+<td width="50%"><img src="assets/gert-pipeline-dark.jpg" width="100%" alt="Pipeline: recorded data, features, model, the gate, evidence. Pass, and it serves; fail, and it is published anyway"/><br><sub>How a candidate earns the right to serve · today, no candidate has passed</sub></td>
+<td width="50%"><img src="assets/gert-gate-dark.jpg" width="100%" alt="Gate chart: pre-registered gate 0.030; Q50 passes, Q90, Q95 and Q99 fail"/><br><sub>The gate: Q50 passed; Q90, Q95 and Q99 failed — 1 of 4, rejected</sub></td>
 </tr></table>
 
 <details>
@@ -123,7 +123,7 @@ Over a whole winter, a 90% load-forecast interval covers about 84% of hours, alr
 
 <table><tr>
 <td width="50%"><img src="assets/site/gert-lab.jpg" width="100%" alt="GERT P50–P99 risk view, interface capture"/><br><sub>P50–P99 risk view · interface capture</sub></td>
-<td width="50%"><img src="assets/site/gert-pipeline.jpg" width="100%" alt="Pipeline: recorded data, features, model, the gate, evidence"/><br><sub>How a candidate earns the right to serve</sub></td>
+<td width="50%"><img src="assets/gert-scenario.jpg" width="100%" alt="How much demand has to move, summer 2023 case: no cut, 21 hours above and 66,683 MWh short; 5% cut, 7 hours and 4,458 MWh; 6.393% cut, 0 hours"/><br><sub>How much demand has to move · summer 2023 case, assumed 80,000 MW</sub></td>
 </tr></table>
 
 - **Pilot sessions:** I ran two pilot sessions of the Historical Lab myself: **115+ participants** by my own attendance count (not published sign-ins), and **57 follow-up survey responses** (53 from the two sessions, 4 from people who ran the lab on their own) **averaging 4.33 / 5** (raw responses not published); GERT is listed on [MERLOT](https://www.merlot.org) and OER Commons (self-submitted listings), and was mentored and tested by Energy Innovation.

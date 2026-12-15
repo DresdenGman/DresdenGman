@@ -357,16 +357,20 @@ A club built as a system, not a meeting. New members learn by doing real project
 
 </td>
 </tr><tr>
-<td width="35%" valign="top"><img src="assets/site/proof-to-ai-group.jpg" width="100%" alt="Proof to AI students and mentors, group photo"/><br><sub>Proof to AI · students and mentors</sub></td>
+<td width="35%" valign="top"><img src="assets/site/proof-to-ai-group.jpg" width="100%" alt="Proof to AI students and mentors, group photo"/><br><sub>Proof to AI · students and mentors</sub>
+
+> **AI generates —<br>you prove.**
+
+[→ prooftoai.org](https://prooftoai.org)
+
+</td>
 <td width="65%" valign="top">
 
 **Proof to AI** · *U.S. 501(c)(3) nonprofit · First Student Ambassador, China Region*
 
-A nonprofit about how math students survive and thrive in the AI era. Its premise: **AI generates — you prove.** Treat a model's answer as the starting point: check every step, find the gap, and only then trust it.
+A nonprofit about how math students survive and thrive in the AI era. Its premise: treat a model's answer as the starting point — check every step, find the gap, and only then trust it.
 
-My work since August 2025: adapting the English AI-proof error bank for Chinese students, hosting bilingual AI Proof Audit sessions, and running three hands-on workshops (25–40 students each) across 4–6 partner schools and math clubs — students hunt for the hidden logical leaps in model-generated proofs. I am now handing the China region's day-to-day hosting to the next ambassador.
-
-[→ prooftoai.org](https://prooftoai.org)
+Since August 2025 I have adapted the English AI-proof error bank for Chinese students, hosted bilingual AI Proof Audit sessions, and run three hands-on workshops (25–40 students each) across 4–6 partner schools and math clubs, where students hunt for the hidden logical leaps in model-generated proofs. I am now handing the China region's day-to-day hosting to the next ambassador.
 
 </td>
 </tr></table>

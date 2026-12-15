@@ -29,7 +29,7 @@ A confident wrong answer is the most dangerous output a system can give, especia
 |:---:|:---:|:---:|
 | have tried the AI glasses I built (survey count); 9 still use them | coverage of my "90%" forecast intervals — winter hours, then the hours of 38 extreme-cold events (pooled; paper under review) | information coefficient of my best trading model, after I found the leak and rejected it |
 
-**[Projects](#projects)** · **[Research](#research)** · **[Open source](#open-source)** · **[Mathematics](#mathematics)** · **[Community](#community)** · **[Competitions](#competitions)** · **[When I was wrong](#when-i-was-wrong)** · **[Writing and music](#writing-and-music)**
+**[Projects](#projects)** · **[Open source](#open-source)** · **[Mathematics](#mathematics)** · **[Community](#community)** · **[When I was wrong](#when-i-was-wrong)** · **[Competitions, writing and music](#competitions-writing-and-music)**
 
 </div>
 
@@ -39,20 +39,17 @@ A confident wrong answer is the most dangerous output a system can give, especia
 
 ## Projects
 
-### 1 · QuietFrame — a system built to say "uncertain"
+<img src="assets/exhibit-01.svg" width="100%" alt="Exhibit 01 · QuietFrame — a system built to say uncertain"/>
 
 <table><tr>
-<td width="55%"><img src="assets/site/quietframe-render.jpg" width="100%" alt="QuietFrame Continuous Facets v0.4 enclosure, studio render"/><br><sub>Continuous Facets v0.4 enclosure · Blender render of the editable model, not a photograph of a manufactured device</sub></td>
-<td width="45%"><img src="assets/site/quietframe-guidance-demo.gif" width="100%" alt="Four-scene guidance animation; a low-confidence detection is shown as Uncertain, not a command"/><br><sub>Guidance demo · designed animation, not a screen recording</sub></td>
+<td width="55%"><img src="assets/bw/quietframe-render.jpg" width="100%" alt="QuietFrame Continuous Facets v0.4 enclosure, studio render"/><br><sub>Continuous Facets v0.4 enclosure · Blender render of the editable model, not a photograph of a manufactured device</sub></td>
+<td width="45%"><img src="assets/bw/quietframe-guidance-demo.gif" width="100%" alt="Four-scene guidance animation; a low-confidence detection is shown as Uncertain, not a command"/><br><sub>Guidance demo · designed animation, not a screen recording</sub></td>
 </tr></table>
 
 I started this because my grandmother lost most of her sight to glaucoma. When I was twelve, she stopped walking to the market alone. Commercial AI glasses cost hundreds of dollars, and most AI sounds equally sure whether it is right or guessing. For someone who cannot double-check with their own eyes, both problems are decisive. So I built the opposite: a pair that costs **under US$35** (US$32.29 itemized) and **stays silent or says "uncertain" rather than guess**. Below a confidence of 0.70, no detection becomes guidance.
 
-It builds on an open-source codebase that the repository credits ([AI-FanGe/OpenAIglasses_for_Navigation](https://github.com/AI-FanGe/OpenAIglasses_for_Navigation)). What I developed: the itemized low-cost build, the confidence-gated guidance, the Lifelog app and the community program described below.
-
 - **20 units given away** with accessory kits; making instruction in 3 communities (my own count) · **64** survey respondents have used them · **85** survey responses (raw data published).
 - **The survey also told me what's wrong.** Only 9 of the 64 were still using the glasses, and 48% said prompts were inaccurate or missed something important. Prompt accuracy is now the first thing to fix.
-- An honest status table in the repository separates what is real, what is a demo and what is only planned.
 - [**OSHWA-certified open-source hardware** (UID US002879)](https://certification.oshwa.org/us002879.html) · [**501(c)(3) nonprofit**](https://hcb.hackclub.com/ai-glasses-for-navigation) — donations are tax-deductible in the US · **First external contributor merged** ([PR #42](https://github.com/DresdenGman/QuietFrame/pull/42)).
 
 *A research prototype — not a medical device, and not a replacement for a cane, a guide dog or mobility training.*
@@ -63,8 +60,8 @@ It builds on an open-source codebase that the repository credits ([AI-FanGe/Open
 <br>
 
 <table><tr>
-<td><img src="assets/site/quietframe-survey-helpfulness.jpg" width="100%" alt="Survey chart: helpfulness ratings"/></td>
-<td><img src="assets/site/quietframe-survey-problems.jpg" width="100%" alt="Survey chart: reported problems, led by inaccurate prompts"/></td>
+<td><img src="assets/bw/quietframe-survey-helpfulness.jpg" width="100%" alt="Survey chart: helpfulness ratings"/></td>
+<td><img src="assets/bw/quietframe-survey-problems.jpg" width="100%" alt="Survey chart: reported problems, led by inaccurate prompts"/></td>
 </tr></table>
 
 - **Survey:** 85 responses from a self-selected, non-random sample. Mean helpfulness 3.47 / 5 among the 64 who had used the glasses. 51 of the 85 were not filled in by the respondent directly (34 by a family member or volunteer, 14 by an organiser, 3 another way). Raw CSV: [docs/FEEDBACK.md](https://github.com/DresdenGman/QuietFrame/blob/main/docs/FEEDBACK.md).
@@ -73,43 +70,50 @@ It builds on an open-source codebase that the repository credits ([AI-FanGe/Open
 - **226 automated tests** (tree at 2026-12-11) · **Privacy:** event history keeps 0 raw video, audio or location fields · **Archive:** [DOI 10.5281/zenodo.23977544](https://doi.org/10.5281/zenodo.23977544)
 - **Limits:** default perception is a colour heuristic; near-field performance has not been measured under the same protocol; the v0.4 enclosure has no published photograph of a built unit yet.
 
+- **Status:** an honest status table in the repository separates what is real, what is a demo and what is only planned.
+- **Credit:** it builds on an open-source codebase that the repository credits ([AI-FanGe/OpenAIglasses_for_Navigation](https://github.com/AI-FanGe/OpenAIglasses_for_Navigation)). What I developed: the itemized low-cost build, the confidence-gated guidance, the Lifelog app and the community program described below.
+
 </details>
 
 [→ Repository & build guide](https://github.com/DresdenGman/QuietFrame) · [→ Live Lifelog demo](https://dresdengman.github.io/QuietFrame/) · [→ Full record](https://dresdengoehner.com/projects/glasses.html)
 
 **Same rule, smaller side project — QuietForecast.** It reads the National Weather Service outage forecast aloud (English, Spanish, Chinese; four marimba sounds) for people who cannot easily read a screen or depend on powered medical devices, and says "not sure" below 0.70 confidence. Levels are checked against a pre-registered rule; not yet tested with users. [→ Try it](https://dresdengman.github.io/QuietForecast/) · [→ Repository](https://github.com/DresdenGman/QuietForecast)
 
-<img src="assets/quietforecast-strip.jpg" width="100%" alt="QuietForecast's four states in a row: Calm on blue, Watch on yellow, Act now on red, Not sure on grey"/>
+<img src="assets/bw/quietforecast-strip.jpg" width="100%" alt="QuietForecast's four states in a row: Calm, Watch, Act now, Not sure — shown here in greyscale; the app uses blue, yellow, red and grey"/>
 
 <br>
 
----
+<img src="assets/exhibit-02.svg" width="100%" alt="Exhibit 02 · Cold spells and GERT — when 90% confident means 64%"/>
 
-## Research
-
-Two solo-author papers, both under review. *Under review means exactly that — neither has been accepted.*
-
-- **"Calibrated for the Winter, Not for the Cold Snap"** — under review at the *International Journal of Forecasting*. Across 38 extreme-cold events in six U.S. power systems, conformal 90% day-ahead load intervals calibrated on earlier winters cover 0.64 of event hours against 0.84 of winter hours, a gap of 20.3 percentage points (95% interval 10.0–30.5). That pooled analysis was not pre-specified; the 13 events of the pre-specified primary design alone are inconclusive (12.9 points, −5.0 to 30.8). These are the results of version 2.0.0 of the code and data repository, which supersedes an earlier version (see [When I was wrong](#when-i-was-wrong)). Preprints: [Zenodo](https://doi.org/10.5281/zenodo.24490221) · [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7770198) · [Research Square](https://doi.org/10.21203/rs.3.rs-11870999/v1).
-- **"Evaluation design and the skill of day-ahead probabilistic load forecasts during heat and cold spells"** — under review at *Applied Energy*. A pre-registered factorial study across 40 U.S. balancing authorities and 1,029 temperature-percentile events: the choice of evaluation design changes which calibration method looks best in 81% of events.
-
-<br>
-
-### 2 · Cold-spell forecasting and GERT — when "90% confident" means 64%
-
-Over a whole winter, a 90% load-forecast interval covers about 84% of hours, already short of its promise. During extreme cold events it falls further. The current version (2.0.0) tests 38 weather-defined cold events in PJM, MISO, ERCOT, SPP, NYISO and ISO-NE (2014–2026), using only information available when the forecast was issued, with two base forecasts: my gradient-boosting quantile forecaster and the operators' own day-ahead forecasts. The first version's protocol was published in the same commit as its results, with no earlier timestamp; for the redesign behind version 2.0.0, the main plan (A9) was merged as a public pull request before the pull requests that contain its results, though that shows publication order, not that no result had been computed first; some later plans were published together with their results.
+Over a whole winter, a 90% load-forecast interval covers about 84% of hours, already short of its promise. During extreme cold events it falls further. I tested 38 weather-defined cold events in PJM, MISO, ERCOT, SPP, NYISO and ISO-NE (2014–2026), using only information available when the forecast was issued, with two base forecasts: my gradient-boosting quantile forecaster and the operators' own day-ahead forecasts.
 
 - **A large gap, not yet established.** Conformal 90% intervals cover **0.64** of event hours against 0.84 of winter hours (20.3 points; 95% interval 10.0–30.5). This pooled 38-event analysis was not pre-specified; the 13 pre-specified primary events alone are inconclusive (12.9 points, −5.0 to 30.8).
 - **It is not just a weak forecaster.** Intervals around the operators' day-ahead forecasts (36 events) show a gap of 18.2 points (12.8–23.6), although those forecasts are more accurate than mine.
 - **The obvious repairs mostly fail.** About 92% of event misses lie above the interval. Recalibration selected without the target event repairs 3 of 23 large-gap events; calibrating on earlier cold events restores coverage only by widening intervals about 1.9-fold.
+
+**Two solo-author papers, both under review.** *Under review means exactly that — neither has been accepted.*
+
+- **"Calibrated for the Winter, Not for the Cold Snap"** — *International Journal of Forecasting*. Preprints: [Zenodo](https://doi.org/10.5281/zenodo.24490221) · [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7770198) · [Research Square](https://doi.org/10.21203/rs.3.rs-11870999/v1).
+- **"Evaluation design and the skill of day-ahead probabilistic load forecasts during heat and cold spells"** — under review at *Applied Energy*. A pre-registered factorial study across 40 U.S. balancing authorities and 1,029 temperature-percentile events: the choice of evaluation design changes which calibration method looks best in 81% of events.
+
+<details>
+<summary><b>Study design and version history</b></summary>
+
+<br>
+
+- **Versions:** these are the results of version 2.0.0 of the code and data repository, which supersedes an earlier version (see [When I was wrong](#when-i-was-wrong)).
+- **Protocol timing:** The first version's protocol was published in the same commit as its results, with no earlier timestamp; for the redesign behind version 2.0.0, the main plan (A9) was merged as a public pull request before the pull requests that contain its results, though that shows publication order, not that no result had been computed first; some later plans were published together with their results.
 - In the first version's four PJM events, PJM's own day-ahead forecasts underestimated every peak (by 1.3% to 6.6%).
+
+</details>
 
 [→ PJM Cold-Spell Calibration Benchmark](https://github.com/DresdenGman/PJM-Cold-Calibration-Benchmark) · [DOI 10.5281/zenodo.24010849](https://doi.org/10.5281/zenodo.24010849)
 
-**GERT (Grid Extreme Risk Toolkit)** puts that lesson into a tool: a forecast may be served only after it clears a calibration gate written before the evaluation window was opened. Version 1.4 missed the gate, so the forecast endpoint refuses to serve it, and the decision is published. I ran two pilot sessions of the Historical Lab myself: **115+ participants** by my own attendance count (not published sign-ins), and **57 follow-up survey responses** (53 from the two sessions, 4 from people who ran the lab on their own) **averaging 4.33 / 5** (raw responses not published); GERT is listed on [MERLOT](https://www.merlot.org) and OER Commons (self-submitted listings), and was mentored and tested by Energy Innovation.
+**GERT (Grid Extreme Risk Toolkit)** puts that lesson into a tool: a forecast may be served only after it clears a calibration gate written before the evaluation window was opened. Version 1.4 missed the gate, so the forecast endpoint refuses to serve it, and the decision is published.
 
 <table><tr>
-<td width="50%"><img src="assets/site/gert-gate.jpg" width="100%" alt="Gate chart: pre-registered gate 0.030; Q50 passes, Q90, Q95 and Q99 fail"/><br><sub>The gate: Q50 passed; Q90, Q95 and Q99 failed — 1 of 4, rejected</sub></td>
-<td width="50%"><img src="assets/site/gert-load-curve.jpg" width="100%" alt="ERCOT summer load curve against an assumed 80,000 MW capacity"/><br><sub>Historical Lab: ERCOT summer 2023 load against an assumed 80,000 MW</sub></td>
+<td width="50%"><img src="assets/bw/gert-gate.jpg" width="100%" alt="Gate chart: pre-registered gate 0.030; Q50 passes, Q90, Q95 and Q99 fail"/><br><sub>The gate: Q50 passed; Q90, Q95 and Q99 failed — 1 of 4, rejected</sub></td>
+<td width="50%"><img src="assets/bw/gert-load-curve.jpg" width="100%" alt="ERCOT summer load curve against an assumed 80,000 MW capacity"/><br><sub>Historical Lab: ERCOT summer 2023 load against an assumed 80,000 MW</sub></td>
 </tr></table>
 
 <details>
@@ -118,10 +122,11 @@ Over a whole winter, a 90% load-forecast interval covers about 84% of hours, alr
 <br>
 
 <table><tr>
-<td width="50%"><img src="assets/site/gert-lab.jpg" width="100%" alt="GERT P50–P99 risk view, interface capture"/><br><sub>P50–P99 risk view · interface capture</sub></td>
-<td width="50%"><img src="assets/site/gert-pipeline.jpg" width="100%" alt="Pipeline: recorded data, features, model, the gate, evidence"/><br><sub>How a candidate earns the right to serve</sub></td>
+<td width="50%"><img src="assets/bw/gert-lab.jpg" width="100%" alt="GERT P50–P99 risk view, interface capture"/><br><sub>P50–P99 risk view · interface capture</sub></td>
+<td width="50%"><img src="assets/bw/gert-pipeline.jpg" width="100%" alt="Pipeline: recorded data, features, model, the gate, evidence"/><br><sub>How a candidate earns the right to serve</sub></td>
 </tr></table>
 
+- **Pilot sessions:** I ran two pilot sessions of the Historical Lab myself: **115+ participants** by my own attendance count (not published sign-ins), and **57 follow-up survey responses** (53 from the two sessions, 4 from people who ran the lab on their own) **averaging 4.33 / 5** (raw responses not published); GERT is listed on [MERLOT](https://www.merlot.org) and OER Commons (self-submitted listings), and was mentored and tested by Energy Innovation.
 - **v1.4 was not promoted.** Absolute coverage errors Q90 0.035, Q95 0.044, Q99 0.032 against a gate of ≤ 0.03. Pinball skill against the seasonal baseline was +0.76 to +0.84 — skilled, and still rejected: the gate is the decision, not the skill score. [Decision record](https://github.com/DresdenGman/Grid-Extreme-Risk-Toolkit-GERT-/blob/main/docs/DECISION_RECORD_ERCOT_v1_4.md)
 - **Historical Lab:** 216 hours of measured ERCOT load in three 72-hour cases. In the summer-2023 case (72 hours), at an assumed 80,000 MW, observed load exceeds capacity for 21 hours (66,683 MWh unserved-energy proxy); with a 5% load reduction, 7 hours. The capacity is an assumption, not a measurement.
 - **Tests:** 147 backend and 83 frontend, passing on 2026-12-05. **Archives:** software [DOI 10.5281/zenodo.23982226](https://doi.org/10.5281/zenodo.23982226) · dataset [DOI 10.5281/zenodo.22975251](https://doi.org/10.5281/zenodo.22975251)
@@ -133,7 +138,7 @@ Over a whole winter, a 90% load-forecast interval covers about 84% of hours, alr
 
 <br>
 
-### 3 · The Backtest That Lied — rejecting my own best result
+<img src="assets/exhibit-03.svg" width="100%" alt="Exhibit 03 · The Backtest That Lied — rejecting my own best result"/>
 
 I built an A-share machine-learning strategy and ran **200+ LightGBM fits** across six experimental phases. The information coefficient looked excellent at **0.94**. It was contemporaneous target leakage. After the fix it fell to **0.10**. A genuine signal remained, concentrated in the least-liquid stocks, and it did not survive costs and realistic execution. I formally terminated the strategy.
 
@@ -145,8 +150,8 @@ A clean negative result is worth more to me than a profitable-looking lie, and I
 **EPSILON** turns that habit into a system other people run. I built its core backtesting and assumption-audit engine; after I founded the AA Club (below), its members took over the review worksheet (now v2), the front end, data-preprocessing scripts and the beginner docs, while I keep core computation, the perturbation engine and release review. Its fixed reference case is a recorded **rejection**: baseline −7.75%, 0 of 5 stress tests passed.
 
 <table><tr>
-<td width="62%"><img src="assets/site/epsilon-evidence.jpg" width="100%" alt="EPSILON lab, evidence view, demo mode"/><br><sub>Lab · evidence view · demo-mode screenshot, not historical performance</sub></td>
-<td width="38%"><img src="assets/site/diamond-challenge.jpg" width="100%" alt="Diamond Challenge 2026 certificate, Third Prize"/><br><sub>Diamond Challenge 2026 · Semifinal Event (Beijing) · Third Prize</sub></td>
+<td width="62%"><img src="assets/bw/epsilon-evidence.jpg" width="100%" alt="EPSILON lab, evidence view, demo mode"/><br><sub>Lab · evidence view · demo-mode screenshot, not historical performance</sub></td>
+<td width="38%"><img src="assets/bw/diamond-challenge.jpg" width="100%" alt="Diamond Challenge 2026 certificate, Third Prize"/><br><sub>Diamond Challenge 2026 · Semifinal Event (Beijing) · Third Prize</sub></td>
 </tr></table>
 
 <details>
@@ -155,8 +160,8 @@ A clean negative result is worth more to me than a profitable-looking lie, and I
 <br>
 
 <table><tr>
-<td><img src="assets/site/epsilon-setup.jpg" width="100%" alt="EPSILON lab setup view"/></td>
-<td><img src="assets/site/epsilon-overview.jpg" width="100%" alt="EPSILON overview screen"/></td>
+<td><img src="assets/bw/epsilon-setup.jpg" width="100%" alt="EPSILON lab setup view"/></td>
+<td><img src="assets/bw/epsilon-overview.jpg" width="100%" alt="EPSILON overview screen"/></td>
 </tr></table>
 
 - **Case 001:** baseline −7.75%, 0/5 perturbations, rejected — a maintainer observation dated 2026-09-13, not an independent reproduction. **Independent replications: 0.**
@@ -170,9 +175,9 @@ A clean negative result is worth more to me than a profitable-looking lie, and I
 
 <br>
 
-### 4 · FutureOS — decisions that remember why they changed
+<img src="assets/exhibit-04.svg" width="100%" alt="Exhibit 04 · FutureOS — decisions that remember why they changed"/>
 
-<img align="right" src="assets/site/futureos.jpg" width="42%" alt="FutureOS guided walkthrough, interface capture"/>
+<img align="right" src="assets/bw/futureos.jpg" width="42%" alt="FutureOS guided walkthrough, interface capture"/>
 
 A decision operating system that keeps the contract made before anyone knew the answer — the question, a probability, a success rule, a deadline — then keeps each update you record, with the evidence you cite, until it resolves. The original forecast is scored with the Brier rule, so later updates cannot improve the score; separating process from luck is a written reflection, not a computed score.
 
@@ -182,8 +187,6 @@ A decision operating system that keeps the contract made before anyone knew the 
 
 <br clear="right">
 
-<br>
-
 ---
 
 ## Open source
@@ -192,26 +195,26 @@ A decision operating system that keeps the contract made before anyone knew the 
 
 **The repositories I have contributed to have 300,000+ combined GitHub stars** (Dify, Argo CD, PEFT, NetworkX, Tornado and others). That is the reach of the projects I worked in, not stars earned by my patches.
 
-<img src="assets/site/upstream-merges.jpg" width="100%" alt="Nine merged pull requests: pandapower, Dify, NetworkX, PEFT, MAPIE, Argo CD, StatsForecast, Pint and Tornado"/>
-
 What I want you to see is how the work changes in review:
 
 - **SALib — Goda Shapley effects** ([PR #686](https://github.com/SALib/SALib/pull/686), 11 files, +659). A new estimator from a research paper. After discussion with the maintainer, the API keeps raw variance-unit effects and exposes normalised shares separately. The maintainer's final optimisation made it roughly 15–50× faster, and I record that as their work. SALib is where my contribution is deepest: 8 merged PRs.
 - **NetworkX — PageRank tolerance** ([PR #8735](https://github.com/networkx/networkx/pull/8735)). I proposed a warning with tests. Reviewers judged it too much, so I cut the PR down to documentation, and the maintainers improved the wording.
 - **MAPIE** ([#953](https://github.com/scikit-learn-contrib/MAPIE/pull/953)): AUROC/AUARC uncertainty metrics · **Fairlearn** ([#1674](https://github.com/fairlearn/fairlearn/pull/1674)): confidence intervals in `plot_metric_frame` · **Briefcase** ([#2939](https://github.com/beeware/briefcase/pull/2939)): CI hardening with zizmor.
 
-<table><tr>
-<td><img src="assets/site/pr-mapie-953.jpg" width="100%" alt="scikit-learn-contrib/MAPIE#953 merged"/></td>
-<td><img src="assets/site/pr-salib-686.jpg" width="100%" alt="SALib/SALib#686 merged"/></td>
-</tr><tr>
-<td><img src="assets/site/pr-statsforecast-1175.jpg" width="100%" alt="Nixtla/statsforecast#1175 merged"/></td>
-<td><img src="assets/site/pr-black-5660.jpg" width="100%" alt="psf/black#5660 merged"/></td>
-</tr></table>
-
 <details>
-<summary><b>Merged pull requests — index</b> (most maintainer exchange first)</summary>
+<summary><b>Merged pull requests — screenshots and index</b> (most maintainer exchange first)</summary>
 
 <br>
+
+<img src="assets/bw/upstream-merges.jpg" width="100%" alt="Nine merged pull requests: pandapower, Dify, NetworkX, PEFT, MAPIE, Argo CD, StatsForecast, Pint and Tornado"/>
+
+<table><tr>
+<td><img src="assets/bw/pr-mapie-953.jpg" width="100%" alt="scikit-learn-contrib/MAPIE#953 merged"/></td>
+<td><img src="assets/bw/pr-salib-686.jpg" width="100%" alt="SALib/SALib#686 merged"/></td>
+</tr><tr>
+<td><img src="assets/bw/pr-statsforecast-1175.jpg" width="100%" alt="Nixtla/statsforecast#1175 merged"/></td>
+<td><img src="assets/bw/pr-black-5660.jpg" width="100%" alt="psf/black#5660 merged"/></td>
+</tr></table>
 
 | Repository | Pull request | What it does | Size |
 |:--|:--|:--|--:|
@@ -255,26 +258,24 @@ Size is the whole merged diff, including commits maintainers pushed to my branch
 
 [→ Write-ups for selected merges](https://github.com/DresdenGman/open-source-contributions) · [→ Case studies: SALib, StatsForecast](https://github.com/DresdenGman/open-source-case-studies)
 
-<br>
-
 ---
 
 ## Mathematics
 
 **30 proof-based answers across five Stack Exchange communities — combined reputation 1,663; on Math Stack Exchange, reputation 1,174** (checked November 28, 2026). The questions run from algebraic geometry and spin geometry to martingales, measure theory and the generalised Monty Hall problem.
 
-<table><tr>
-<td><img src="assets/site/mse-clifford.jpg" width="100%" alt="Answer: decomposition of the Clifford algebra, accepted"/></td>
-<td><img src="assets/site/mse-group-homology.jpg" width="100%" alt="Answer: group homology of the integers, accepted"/></td>
-</tr><tr>
-<td><img src="assets/site/mse-monty-hall.jpg" width="100%" alt="Answer: the generalised Monty Hall problem"/></td>
-<td><img src="assets/site/mse-metric-embedding.jpg" width="100%" alt="Answer: embedding the square-root metric on R into R^n"/></td>
-</tr></table>
-
 <details>
 <summary><b>Selected answers</b> (most exchange with the asker first)</summary>
 
 <br>
+
+<table><tr>
+<td><img src="assets/bw/mse-clifford.jpg" width="100%" alt="Answer: decomposition of the Clifford algebra, accepted"/></td>
+<td><img src="assets/bw/mse-group-homology.jpg" width="100%" alt="Answer: group homology of the integers, accepted"/></td>
+</tr><tr>
+<td><img src="assets/bw/mse-monty-hall.jpg" width="100%" alt="Answer: the generalised Monty Hall problem"/></td>
+<td><img src="assets/bw/mse-metric-embedding.jpg" width="100%" alt="Answer: embedding the square-root metric on R into R^n"/></td>
+</tr></table>
 
 | Question | Result |
 |:--|:--|
@@ -307,14 +308,12 @@ Three early answers were deleted on 2026-11-16 after a self-audit of how they ha
 
 [→ Profile](https://math.stackexchange.com/users/1769665/dresdeng) · [→ Every answer with its exchange](https://dresdengoehner.com/math.html)
 
-<br>
-
 ---
 
 ## Community
 
 <table><tr>
-<td width="58%" valign="top"><img src="assets/site/club-brochure-en.jpg" width="100%" alt="The club's brochure: mathematical modeling, data visualization projects and club activities"/><br><sub>The club's own brochure</sub></td>
+<td width="58%" valign="top"><img src="assets/bw/club-brochure-en.jpg" width="100%" alt="The club's brochure: mathematical modeling, data visualization projects and club activities"/><br><sub>The club's own brochure</sub></td>
 <td width="42%" valign="top">
 
 **AA Club — Applied Mathematics and AI** · *founded and led*
@@ -326,7 +325,7 @@ A club built as a system, not a meeting. New members learn by doing real project
 
 </td>
 </tr><tr>
-<td width="58%" valign="top"><img src="assets/site/proof-to-ai-group.jpg" width="100%" alt="Proof to AI students and mentors, group photo"/><br><sub>Proof to AI · students and mentors</sub></td>
+<td width="58%" valign="top"><img src="assets/bw/proof-to-ai-group.jpg" width="100%" alt="Proof to AI students and mentors, group photo"/><br><sub>Proof to AI · students and mentors</sub></td>
 <td width="42%" valign="top">
 
 **Proof to AI** · *U.S. 501(c)(3) nonprofit · First Student Ambassador, China Region*
@@ -342,14 +341,6 @@ My work since August 2025: adapting the English AI-proof error bank for Chinese 
 
 **Digital help for low-vision seniors** · *since grade 8* — a separate, offline line of work: at a community elder-service station in Beijing, and now at a senior center in California, I sit with a fixed group of older adults with low vision and set up the tools already on their phones — screen readers, large text, scam-text blocking, appointment and bill help. Before leaving Beijing I trained two younger students to take over, and left each regular a one-page card of their own settings and habits. No prototypes, no testing on them — just the help itself.
 
-<br>
-
----
-
-## Competitions
-
-USAMO 2026 Qualifier · AIME 2026 14/15 · BMO Round 2 Distinction · SMT 2026 Algebra 3rd, Discrete 7th · BPhO Round 1 Global Top Gold · USACO Gold. Certificates are on [my proof page](https://dresdengoehner.com/proof.html).
-
 ---
 
 ## When I was wrong
@@ -364,7 +355,10 @@ Most portfolios list wins. These are mine in the other direction, and each is do
 - **Glasses that don't yet work well enough.** Nearly half of surveyed users found the prompts inaccurate, and only 9 of 64 were still using them.
 - **Answers I took down.** I deleted three early Math Stack Exchange answers after auditing how they had been received.
 
-### Engineering & Verification
+<details>
+<summary><b>How I use AI tools, and what I verify myself</b></summary>
+
+<br>
 
 I am responsible for every change I submit. I use AI tools as a secondary aid, not as a substitute for reading the code or designing the fix.
 
@@ -373,19 +367,19 @@ I am responsible for every change I submit. I use AI tools as a secondary aid, n
 
 **Calibration in practice:** In [NetworkX #8735](https://github.com/networkx/networkx/pull/8735), my first patch added a runtime warning. A maintainer pointed out that warnings add overhead and are often ignored for a parameter-interpretation issue, so I removed the warning and its tests and reduced the PR to a documentation note, which was then improved by a second maintainer and merged. Knowing when to pull back is part of the work.
 
-<br>
+</details>
 
 ---
 
-## Writing and music
+## Competitions, writing and music
+
+**Competitions.** USAMO 2026 Qualifier · AIME 2026 14/15 · BMO Round 2 Distinction · SMT 2026 Algebra 3rd, Discrete 7th · BPhO Round 1 Global Top Gold · USACO Gold. Certificates are on [my proof page](https://dresdengoehner.com/proof.html).
 
 **[The result I refused to call reliable](https://dresdengoehner.com/notes/the-result-i-refused-to-call-reliable.html)** — an essay (August 2026) on why GERT v1.4 was not shipped:
 
 > *If a test cannot stop a release, it is not a gate; it is decoration.*
 
 **Marimba and orchestra.** I have played percussion since grade 3 and led my school symphony orchestra as its president since grade 7; we took a city-level first place. The music playing on [my website](https://dresdengoehner.com) is me on marimba, and QuietForecast's four alert sounds are marimba figures: a held roll means "not sure".
-
-<br>
 
 ---
 

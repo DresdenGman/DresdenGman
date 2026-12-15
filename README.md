@@ -191,22 +191,29 @@ A decision operating system that keeps the contract made before anyone knew the 
 
 #### Also in the workshop
 
-Two smaller design-and-mathematics studies. Neither has left the computer yet, and both say so.
+Three smaller design studies. Every picture here is a render, and each caption says what kind.
 
 <table><tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <img src="assets/form-follows-force.jpg" width="100%" alt="Form Follows Force: a chair, a bridge model and a lamp stand shaped by topology optimization, Blender render of the STL files"/>
 
-**[Form Follows Force](https://github.com/DresdenGman/Form-Follows-Force)** · A chair, a lamp and a bridge model in which every gram of material was placed by a load, and a ledger of where that idea won and where it lost. In simulation, conventional twins built from exactly the same amount of material deflect 4.9× to 5.5× as much; the lower bounds against unperforated twins are in the repo's ledger.
+**[Form Follows Force](https://github.com/DresdenGman/Form-Follows-Force)** · A chair, a lamp and a bridge model in which every gram of material was placed by a load, and a ledger of where that idea won and where it lost. In simulation, conventional twins built from exactly the same amount of material deflect 4.9× to 5.5× as much (lower bounds are in the repo's ledger).
 
 <sub>Blender render of the STL files · a linear-elastic simulation study: nothing has been printed or load-tested yet</sub>
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <img src="assets/tactile-math-atlas.jpg" width="100%" alt="Tactile Math Atlas: six tactile math plates with braille labels, from a linear graph to the Riemann zeta function, renders of the meshes"/>
 
 **[Tactile Math Atlas](https://dresdengman.github.io/Tactile-Math-Atlas/site/)** · A graph you can read with your hands, hear left to right, and have explained aloud: 28 3D-printable plates for blind and low-vision students, from y = x to the Riemann zeta function, each with a spoken tour and a tone file.
 
 <sub>Renders of the meshes, not photographs · nothing has been printed, reviewed by a braille transcriber, or tried with a blind or low-vision student yet</sub>
+</td>
+<td width="33%" valign="top">
+<img src="assets/code-rain-ring.jpg" width="100%" alt="Code Rain Ring: a square-headed metal ring with green code rain on a small display, AI-assisted concept render based on the CAD"/>
+
+**[Code Rain Ring](https://github.com/DresdenGman/code-rain-ring)** · A metal ring with Matrix-style code rain on a 0.66" OLED: tap to wake, magnetic charging, a head about 4.15 mm thick, in two sizes. Designed from scratch in parametric CAD (Python + CadQuery) over 10 iterations, inspired by Daniel Idle's Digital Rain Ring.
+
+<sub>AI-assisted concept render based on the CAD, not a photograph · the repo lists the open issues, including how the display goes into the shell</sub>
 </td>
 </tr></table>
 

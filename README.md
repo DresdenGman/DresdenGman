@@ -42,8 +42,8 @@ A confident wrong answer is the most dangerous output a system can give, especia
 <img src="assets/exhibit-01.svg" width="100%" alt="Exhibit 01 · QuietFrame — a system built to say uncertain"/>
 
 <table><tr>
-<td width="55%"><img src="assets/bw/quietframe-render.jpg" width="100%" alt="QuietFrame Continuous Facets v0.4 enclosure, studio render"/><br><sub>Continuous Facets v0.4 enclosure · Blender render of the editable model, not a photograph of a manufactured device</sub></td>
-<td width="45%"><img src="assets/bw/quietframe-guidance-demo.gif" width="100%" alt="Four-scene guidance animation; a low-confidence detection is shown as Uncertain, not a command"/><br><sub>Guidance demo · designed animation, not a screen recording</sub></td>
+<td width="55%"><img src="assets/quietframe-white.jpg" width="100%" alt="QuietFrame Continuous Facets enclosure in white, studio render"/><br><sub>Continuous Facets enclosure, white · Blender render of the editable model, not a photograph of a manufactured device</sub></td>
+<td width="45%"><img src="assets/quietframe-gate.svg" width="100%" alt="Confidence gate: four illustrative detections; the one below 0.70 becomes “uncertain” instead of guidance"/><br><sub>The confidence gate · designed animation with illustrative values, not a recording</sub></td>
 </tr></table>
 
 I started this because my grandmother lost most of her sight to glaucoma. When I was twelve, she stopped walking to the market alone. Commercial AI glasses cost hundreds of dollars, and most AI sounds equally sure whether it is right or guessing. For someone who cannot double-check with their own eyes, both problems are decisive. So I built the opposite: a pair that costs **under US$35** (US$32.29 itemized) and **stays silent or says "uncertain" rather than guess**. Below a confidence of 0.70, no detection becomes guidance.
@@ -60,8 +60,8 @@ I started this because my grandmother lost most of her sight to glaucoma. When I
 <br>
 
 <table><tr>
-<td><img src="assets/bw/quietframe-survey-helpfulness.jpg" width="100%" alt="Survey chart: helpfulness ratings"/></td>
-<td><img src="assets/bw/quietframe-survey-problems.jpg" width="100%" alt="Survey chart: reported problems, led by inaccurate prompts"/></td>
+<td><img src="assets/site/quietframe-survey-helpfulness.jpg" width="100%" alt="Survey chart: helpfulness ratings"/></td>
+<td><img src="assets/site/quietframe-survey-problems.jpg" width="100%" alt="Survey chart: reported problems, led by inaccurate prompts"/></td>
 </tr></table>
 
 - **Survey:** 85 responses from a self-selected, non-random sample. Mean helpfulness 3.47 / 5 among the 64 who had used the glasses. 51 of the 85 were not filled in by the respondent directly (34 by a family member or volunteer, 14 by an organiser, 3 another way). Raw CSV: [docs/FEEDBACK.md](https://github.com/DresdenGman/QuietFrame/blob/main/docs/FEEDBACK.md).
@@ -79,7 +79,7 @@ I started this because my grandmother lost most of her sight to glaucoma. When I
 
 **Same rule, smaller side project — QuietForecast.** It reads the National Weather Service outage forecast aloud (English, Spanish, Chinese; four marimba sounds) for people who cannot easily read a screen or depend on powered medical devices, and says "not sure" below 0.70 confidence. Levels are checked against a pre-registered rule; not yet tested with users. [→ Try it](https://dresdengman.github.io/QuietForecast/) · [→ Repository](https://github.com/DresdenGman/QuietForecast)
 
-<img src="assets/bw/quietforecast-strip.jpg" width="100%" alt="QuietForecast's four states in a row: Calm, Watch, Act now, Not sure — shown here in greyscale; the app uses blue, yellow, red and grey"/>
+<img src="assets/quietforecast-strip.jpg" width="100%" alt="QuietForecast's four states in a row: Calm on blue, Watch on yellow, Act now on red, Not sure on grey"/>
 
 <br>
 
@@ -112,8 +112,8 @@ Over a whole winter, a 90% load-forecast interval covers about 84% of hours, alr
 **GERT (Grid Extreme Risk Toolkit)** puts that lesson into a tool: a forecast may be served only after it clears a calibration gate written before the evaluation window was opened. Version 1.4 missed the gate, so the forecast endpoint refuses to serve it, and the decision is published.
 
 <table><tr>
-<td width="50%"><img src="assets/bw/gert-gate.jpg" width="100%" alt="Gate chart: pre-registered gate 0.030; Q50 passes, Q90, Q95 and Q99 fail"/><br><sub>The gate: Q50 passed; Q90, Q95 and Q99 failed — 1 of 4, rejected</sub></td>
-<td width="50%"><img src="assets/bw/gert-load-curve.jpg" width="100%" alt="ERCOT summer load curve against an assumed 80,000 MW capacity"/><br><sub>Historical Lab: ERCOT summer 2023 load against an assumed 80,000 MW</sub></td>
+<td width="50%"><img src="assets/site/gert-gate.jpg" width="100%" alt="Gate chart: pre-registered gate 0.030; Q50 passes, Q90, Q95 and Q99 fail"/><br><sub>The gate: Q50 passed; Q90, Q95 and Q99 failed — 1 of 4, rejected</sub></td>
+<td width="50%"><img src="assets/site/gert-load-curve.jpg" width="100%" alt="ERCOT summer load curve against an assumed 80,000 MW capacity"/><br><sub>Historical Lab: ERCOT summer 2023 load against an assumed 80,000 MW</sub></td>
 </tr></table>
 
 <details>
@@ -122,8 +122,8 @@ Over a whole winter, a 90% load-forecast interval covers about 84% of hours, alr
 <br>
 
 <table><tr>
-<td width="50%"><img src="assets/bw/gert-lab.jpg" width="100%" alt="GERT P50–P99 risk view, interface capture"/><br><sub>P50–P99 risk view · interface capture</sub></td>
-<td width="50%"><img src="assets/bw/gert-pipeline.jpg" width="100%" alt="Pipeline: recorded data, features, model, the gate, evidence"/><br><sub>How a candidate earns the right to serve</sub></td>
+<td width="50%"><img src="assets/site/gert-lab.jpg" width="100%" alt="GERT P50–P99 risk view, interface capture"/><br><sub>P50–P99 risk view · interface capture</sub></td>
+<td width="50%"><img src="assets/site/gert-pipeline.jpg" width="100%" alt="Pipeline: recorded data, features, model, the gate, evidence"/><br><sub>How a candidate earns the right to serve</sub></td>
 </tr></table>
 
 - **Pilot sessions:** I ran two pilot sessions of the Historical Lab myself: **115+ participants** by my own attendance count (not published sign-ins), and **57 follow-up survey responses** (53 from the two sessions, 4 from people who ran the lab on their own) **averaging 4.33 / 5** (raw responses not published); GERT is listed on [MERLOT](https://www.merlot.org) and OER Commons (self-submitted listings), and was mentored and tested by Energy Innovation.
@@ -150,8 +150,8 @@ A clean negative result is worth more to me than a profitable-looking lie, and I
 **EPSILON** turns that habit into a system other people run. I built its core backtesting and assumption-audit engine; after I founded the AA Club (below), its members took over the review worksheet (now v2), the front end, data-preprocessing scripts and the beginner docs, while I keep core computation, the perturbation engine and release review. Its fixed reference case is a recorded **rejection**: baseline −7.75%, 0 of 5 stress tests passed.
 
 <table><tr>
-<td width="62%"><img src="assets/bw/epsilon-evidence.jpg" width="100%" alt="EPSILON lab, evidence view, demo mode"/><br><sub>Lab · evidence view · demo-mode screenshot, not historical performance</sub></td>
-<td width="38%"><img src="assets/bw/diamond-challenge.jpg" width="100%" alt="Diamond Challenge 2026 certificate, Third Prize"/><br><sub>Diamond Challenge 2026 · Semifinal Event (Beijing) · Third Prize</sub></td>
+<td width="62%"><img src="assets/site/epsilon-evidence.jpg" width="100%" alt="EPSILON lab, evidence view, demo mode"/><br><sub>Lab · evidence view · demo-mode screenshot, not historical performance</sub></td>
+<td width="38%"><img src="assets/site/diamond-challenge.jpg" width="100%" alt="Diamond Challenge 2026 certificate, Third Prize"/><br><sub>Diamond Challenge 2026 · Semifinal Event (Beijing) · Third Prize</sub></td>
 </tr></table>
 
 <details>
@@ -160,8 +160,8 @@ A clean negative result is worth more to me than a profitable-looking lie, and I
 <br>
 
 <table><tr>
-<td><img src="assets/bw/epsilon-setup.jpg" width="100%" alt="EPSILON lab setup view"/></td>
-<td><img src="assets/bw/epsilon-overview.jpg" width="100%" alt="EPSILON overview screen"/></td>
+<td><img src="assets/site/epsilon-setup.jpg" width="100%" alt="EPSILON lab setup view"/></td>
+<td><img src="assets/site/epsilon-overview.jpg" width="100%" alt="EPSILON overview screen"/></td>
 </tr></table>
 
 - **Case 001:** baseline −7.75%, 0/5 perturbations, rejected — a maintainer observation dated 2026-09-13, not an independent reproduction. **Independent replications: 0.**
@@ -177,7 +177,7 @@ A clean negative result is worth more to me than a profitable-looking lie, and I
 
 <img src="assets/exhibit-04.svg" width="100%" alt="Exhibit 04 · FutureOS — decisions that remember why they changed"/>
 
-<img align="right" src="assets/bw/futureos.jpg" width="42%" alt="FutureOS guided walkthrough, interface capture"/>
+<img align="right" src="assets/site/futureos.jpg" width="42%" alt="FutureOS guided walkthrough, interface capture"/>
 
 A decision operating system that keeps the contract made before anyone knew the answer — the question, a probability, a success rule, a deadline — then keeps each update you record, with the evidence you cite, until it resolves. The original forecast is scored with the Brier rule, so later updates cannot improve the score; separating process from luck is a written reflection, not a computed score.
 
@@ -206,14 +206,14 @@ What I want you to see is how the work changes in review:
 
 <br>
 
-<img src="assets/bw/upstream-merges.jpg" width="100%" alt="Nine merged pull requests: pandapower, Dify, NetworkX, PEFT, MAPIE, Argo CD, StatsForecast, Pint and Tornado"/>
+<img src="assets/site/upstream-merges.jpg" width="100%" alt="Nine merged pull requests: pandapower, Dify, NetworkX, PEFT, MAPIE, Argo CD, StatsForecast, Pint and Tornado"/>
 
 <table><tr>
-<td><img src="assets/bw/pr-mapie-953.jpg" width="100%" alt="scikit-learn-contrib/MAPIE#953 merged"/></td>
-<td><img src="assets/bw/pr-salib-686.jpg" width="100%" alt="SALib/SALib#686 merged"/></td>
+<td><img src="assets/site/pr-mapie-953.jpg" width="100%" alt="scikit-learn-contrib/MAPIE#953 merged"/></td>
+<td><img src="assets/site/pr-salib-686.jpg" width="100%" alt="SALib/SALib#686 merged"/></td>
 </tr><tr>
-<td><img src="assets/bw/pr-statsforecast-1175.jpg" width="100%" alt="Nixtla/statsforecast#1175 merged"/></td>
-<td><img src="assets/bw/pr-black-5660.jpg" width="100%" alt="psf/black#5660 merged"/></td>
+<td><img src="assets/site/pr-statsforecast-1175.jpg" width="100%" alt="Nixtla/statsforecast#1175 merged"/></td>
+<td><img src="assets/site/pr-black-5660.jpg" width="100%" alt="psf/black#5660 merged"/></td>
 </tr></table>
 
 | Repository | Pull request | What it does | Size |
@@ -270,11 +270,11 @@ Size is the whole merged diff, including commits maintainers pushed to my branch
 <br>
 
 <table><tr>
-<td><img src="assets/bw/mse-clifford.jpg" width="100%" alt="Answer: decomposition of the Clifford algebra, accepted"/></td>
-<td><img src="assets/bw/mse-group-homology.jpg" width="100%" alt="Answer: group homology of the integers, accepted"/></td>
+<td><img src="assets/site/mse-clifford.jpg" width="100%" alt="Answer: decomposition of the Clifford algebra, accepted"/></td>
+<td><img src="assets/site/mse-group-homology.jpg" width="100%" alt="Answer: group homology of the integers, accepted"/></td>
 </tr><tr>
-<td><img src="assets/bw/mse-monty-hall.jpg" width="100%" alt="Answer: the generalised Monty Hall problem"/></td>
-<td><img src="assets/bw/mse-metric-embedding.jpg" width="100%" alt="Answer: embedding the square-root metric on R into R^n"/></td>
+<td><img src="assets/site/mse-monty-hall.jpg" width="100%" alt="Answer: the generalised Monty Hall problem"/></td>
+<td><img src="assets/site/mse-metric-embedding.jpg" width="100%" alt="Answer: embedding the square-root metric on R into R^n"/></td>
 </tr></table>
 
 | Question | Result |
@@ -313,7 +313,7 @@ Three early answers were deleted on 2026-11-16 after a self-audit of how they ha
 ## Community
 
 <table><tr>
-<td width="58%" valign="top"><img src="assets/bw/club-brochure-en.jpg" width="100%" alt="The club's brochure: mathematical modeling, data visualization projects and club activities"/><br><sub>The club's own brochure</sub></td>
+<td width="58%" valign="top"><img src="assets/site/club-brochure-en.jpg" width="100%" alt="The club's brochure: mathematical modeling, data visualization projects and club activities"/><br><sub>The club's own brochure</sub></td>
 <td width="42%" valign="top">
 
 **AA Club — Applied Mathematics and AI** · *founded and led*
@@ -325,7 +325,7 @@ A club built as a system, not a meeting. New members learn by doing real project
 
 </td>
 </tr><tr>
-<td width="58%" valign="top"><img src="assets/bw/proof-to-ai-group.jpg" width="100%" alt="Proof to AI students and mentors, group photo"/><br><sub>Proof to AI · students and mentors</sub></td>
+<td width="58%" valign="top"><img src="assets/site/proof-to-ai-group.jpg" width="100%" alt="Proof to AI students and mentors, group photo"/><br><sub>Proof to AI · students and mentors</sub></td>
 <td width="42%" valign="top">
 
 **Proof to AI** · *U.S. 501(c)(3) nonprofit · First Student Ambassador, China Region*

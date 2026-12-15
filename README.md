@@ -204,7 +204,7 @@ Three smaller design studies. Every picture here is a render, and each caption s
 <td width="33%" valign="top">
 <img src="assets/tactile-math-atlas.jpg" width="100%" alt="Tactile Math Atlas: six tactile math plates with braille labels, from a linear graph to the Riemann zeta function, renders of the meshes"/>
 
-**[Tactile Math Atlas](https://dresdengman.github.io/Tactile-Math-Atlas/site/)** · A graph you can read with your hands, hear left to right, and have explained aloud: 28 3D-printable plates for blind and low-vision students, from y = x to the Riemann zeta function, each with a spoken tour and a tone file.
+**[Tactile Math Atlas](https://github.com/DresdenGman/Tactile_Atlas)** · A graph you can read with your hands, hear left to right, and have explained aloud: 28 3D-printable plates for blind and low-vision students, from y = x to the Riemann zeta function, each with a spoken tour and a tone file. [Live atlas ↗](https://dresdengman.github.io/Tactile_Atlas/site/)
 
 <sub>Renders of the meshes, not photographs · nothing has been printed, reviewed by a braille transcriber, or tried with a blind or low-vision student yet</sub>
 </td>

@@ -42,7 +42,7 @@ A confident wrong answer is the most dangerous output a system can give, especia
 <img src="assets/exhibit-01.svg" width="100%" alt="Exhibit 01 · QuietFrame — a system built to say uncertain"/>
 
 <table><tr>
-<td width="55%"><img src="assets/quietframe-white.jpg" width="100%" alt="QuietFrame Continuous Facets enclosure in white, studio render"/><br><sub>Continuous Facets enclosure, white · Blender render of the editable model, not a photograph of a manufactured device</sub></td>
+<td width="55%"><img src="assets/quietframe-black.jpg" width="100%" alt="QuietFrame Continuous Facets enclosure in matte black PLA, studio render"/><br><sub>Continuous Facets enclosure, matte black PLA · Blender render of the editable model, not a photograph of a manufactured device</sub></td>
 <td width="45%"><img src="assets/quietframe-gate.svg" width="100%" alt="Confidence gate: four illustrative detections; the one below 0.70 becomes “uncertain” instead of guidance"/><br><sub>The confidence gate · designed animation with illustrative values, not a recording</sub></td>
 </tr></table>
 

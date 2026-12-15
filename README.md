@@ -294,6 +294,8 @@ Size is the whole merged diff, including commits maintainers pushed to my branch
 
 **30 proof-based answers across five Stack Exchange communities — combined reputation 1,663; on Math Stack Exchange, reputation 1,174** (checked November 28, 2026). The questions run from algebraic geometry and spin geometry to martingales, measure theory and the generalised Monty Hall problem.
 
+**[Why prove it yourself?](https://github.com/DresdenGman/why-prove)** — a short essay on why I still write proofs by hand: *"AI made generating answers cheap. It did not make mattering who checked them cheap."*
+
 <details>
 <summary><b>Selected answers</b> (most exchange with the asker first)</summary>
 
@@ -368,6 +370,8 @@ My work since August 2025: adapting the English AI-proof error bank for Chinese 
 
 </td>
 </tr></table>
+
+**[Nexus Club OS](https://github.com/DresdenGman/nexus-club-os)** · a bilingual (English / Chinese) club platform I built for my school: club directory, membership applications, activity coordination and approvals in one workspace. It is a code project; no usage numbers are claimed.
 
 **Digital help for low-vision seniors** · *since grade 8* — a separate, offline line of work: at a community elder-service station in Beijing, and now at a senior center in California, I sit with a fixed group of older adults with low vision and set up the tools already on their phones — screen readers, large text, scam-text blocking, appointment and bill help. Before leaving Beijing I trained two younger students to take over, and left each regular a one-page card of their own settings and habits. No prototypes, no testing on them — just the help itself.
 

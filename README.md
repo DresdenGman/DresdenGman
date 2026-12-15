@@ -294,6 +294,8 @@ Size is the whole merged diff, including commits maintainers pushed to my branch
 
 **30 proof-based answers across five Stack Exchange communities — combined reputation 1,663; on Math Stack Exchange, reputation 1,174** (checked November 28, 2026). The questions run from algebraic geometry and spin geometry to martingales, measure theory and the generalised Monty Hall problem.
 
+**[Why prove it yourself?](https://github.com/DresdenGman/why-prove)** — a short essay on why I still write proofs by hand: *"AI made generating answers cheap. It did not make mattering who checked them cheap."*
+
 <details>
 <summary><b>Selected answers</b> (most exchange with the asker first)</summary>
 
@@ -355,19 +357,25 @@ A club built as a system, not a meeting. New members learn by doing real project
 
 </td>
 </tr><tr>
-<td width="35%" valign="top"><img src="assets/site/proof-to-ai-group.jpg" width="100%" alt="Proof to AI students and mentors, group photo"/><br><sub>Proof to AI · students and mentors</sub></td>
-<td width="65%" valign="top">
+<td width="35%" valign="top"><img src="assets/site/proof-to-ai-group.jpg" width="100%" alt="Proof to AI students and mentors, group photo"/><br><sub>Proof to AI · students and mentors</sub>
 
-**Proof to AI** · *U.S. 501(c)(3) nonprofit · First Student Ambassador, China Region*
-
-A nonprofit about how math students survive and thrive in the AI era. Its premise: **AI generates — you prove.** Treat a model's answer as the starting point: check every step, find the gap, and only then trust it.
-
-My work since August 2025: adapting the English AI-proof error bank for Chinese students, hosting bilingual AI Proof Audit sessions, and running three hands-on workshops (25–40 students each) across 4–6 partner schools and math clubs — students hunt for the hidden logical leaps in model-generated proofs. I am now handing the China region's day-to-day hosting to the next ambassador.
+> **AI generates —<br>you prove.**
 
 [→ prooftoai.org](https://prooftoai.org)
 
 </td>
+<td width="65%" valign="top">
+
+**Proof to AI** · *U.S. 501(c)(3) nonprofit · First Student Ambassador, China Region*
+
+A nonprofit about how math students survive and thrive in the AI era. Its premise: treat a model's answer as the starting point — check every step, find the gap, and only then trust it.
+
+Since August 2025 I have adapted the English AI-proof error bank for Chinese students, hosted bilingual AI Proof Audit sessions, and run three hands-on workshops (25–40 students each) across 4–6 partner schools and math clubs, where students hunt for the hidden logical leaps in model-generated proofs. I am now handing the China region's day-to-day hosting to the next ambassador.
+
+</td>
 </tr></table>
+
+**[Nexus Club OS](https://github.com/DresdenGman/nexus-club-os)** · a bilingual (English / Chinese) club platform I built for my school: club directory, membership applications, activity coordination and approvals in one workspace. It is a code project; no usage numbers are claimed.
 
 **Digital help for low-vision seniors** · *since grade 8* — a separate, offline line of work: at a community elder-service station in Beijing, and now at a senior center in California, I sit with a fixed group of older adults with low vision and set up the tools already on their phones — screen readers, large text, scam-text blocking, appointment and bill help. Before leaving Beijing I trained two younger students to take over, and left each regular a one-page card of their own settings and habits. No prototypes, no testing on them — just the help itself.
 

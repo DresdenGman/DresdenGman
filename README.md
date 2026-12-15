@@ -111,10 +111,6 @@ Over a whole winter, a 90% load-forecast interval covers about 84% of hours, alr
 
 **GERT (Grid Extreme Risk Toolkit)** puts that lesson into a tool: a forecast may be served only after it clears a calibration gate written before the evaluation window was opened. Version 1.4 missed the gate, so the forecast endpoint refuses to serve it, and the decision is published.
 
-<img src="assets/gert-tail.jpg" width="100%" alt="The grid fails at the tail, not at the average: recorded ERCOT load, Aug 9–11 2023, peaking at 85,464 MW above an assumed capacity of 80,000 MW"/>
-
-<sub>Historical Lab, recorded ERCOT load in summer 2023 (21 hours above the line) · the 80,000 MW capacity is a lab assumption, not an ERCOT rating</sub>
-
 <table><tr>
 <td width="50%"><img src="assets/gert-pipeline-dark.jpg" width="100%" alt="Pipeline: recorded data, features, model, the gate, evidence. Pass, and it serves; fail, and it is published anyway"/><br><sub>How a candidate earns the right to serve · today, no candidate has passed</sub></td>
 <td width="50%"><img src="assets/gert-gate-dark.jpg" width="100%" alt="Gate chart: pre-registered gate 0.030; Q50 passes, Q90, Q95 and Q99 fail"/><br><sub>The gate: Q50 passed; Q90, Q95 and Q99 failed — 1 of 4, rejected</sub></td>
